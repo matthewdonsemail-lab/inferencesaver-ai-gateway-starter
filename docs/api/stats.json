@@ -1,21 +1,21 @@
 {
   "version": "0.1.0",
-  "generatedAt": "2026-11-30T07:10:47.825Z",
-  "total": 295,
+  "generatedAt": "2026-12-01T01:29:43.059Z",
+  "total": 296,
   "byModality": {
     "video": 123,
-    "image": 117,
+    "image": 118,
     "audio": 55
   },
   "byProvider": {
     "inferencesaver": 17,
-    "replicate": 218,
+    "replicate": 219,
     "fala": 24,
     "huggingface": 36
   },
   "byCapability": {
     "video_generation": 117,
-    "image_generation": 117,
+    "image_generation": 118,
     "audio_generation": 50,
     "motion_control": 6,
     "audio_transcription": 5

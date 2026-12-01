@@ -552,6 +552,14 @@
     "tokens": "seedream-3 replicate/bytedance/seedream-3 replicate image_generation image 1:1 3:4 4:3 16:9 9:16 2:3 3:2 21:9 custom  "
   },
   {
+    "id": "replicate/kwaivgi/kling-v4-image",
+    "name": "kling-v4-image",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "kling-v4-image replicate/kwaivgi/kling-v4-image replicate image_generation image auto 1:1 16:9 9:16 4:3 3:4 3:2 2:3 21:9 2k 4k 8k "
+  },
+  {
     "id": "replicate/luma/photon",
     "name": "photon",
     "provider": "replicate",
@@ -2296,20 +2304,20 @@
     "tokens": "zhengpeng7/birefnet huggingface/zhengpeng7/birefnet huggingface image_generation image   "
   },
   {
-    "id": "huggingface/briaai/RMBG-2.0",
-    "name": "briaai/RMBG-2.0",
-    "provider": "huggingface",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "briaai/rmbg-2.0 huggingface/briaai/rmbg-2.0 huggingface image_generation image   "
-  },
-  {
     "id": "huggingface/facebook/mask2former-swin-large-ade-semantic",
     "name": "facebook/mask2former-swin-large-ade-semantic",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "facebook/mask2former-swin-large-ade-semantic huggingface/facebook/mask2former-swin-large-ade-semantic huggingface image_generation image   "
+  },
+  {
+    "id": "huggingface/briaai/RMBG-2.0",
+    "name": "briaai/RMBG-2.0",
+    "provider": "huggingface",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "briaai/rmbg-2.0 huggingface/briaai/rmbg-2.0 huggingface image_generation image   "
   },
   {
     "id": "huggingface/google/vit-base-patch16-224",
@@ -2320,20 +2328,20 @@
     "tokens": "google/vit-base-patch16-224 huggingface/google/vit-base-patch16-224 huggingface image_generation image   "
   },
   {
-    "id": "huggingface/timm/mobilenetv3_small_100.lamb_in1k",
-    "name": "timm/mobilenetv3_small_100.lamb_in1k",
-    "provider": "huggingface",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "timm/mobilenetv3_small_100.lamb_in1k huggingface/timm/mobilenetv3_small_100.lamb_in1k huggingface image_generation image   "
-  },
-  {
     "id": "huggingface/timm/tf_efficientnetv2_s.in21k_ft_in1k",
     "name": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "timm/tf_efficientnetv2_s.in21k_ft_in1k huggingface/timm/tf_efficientnetv2_s.in21k_ft_in1k huggingface image_generation image   "
+  },
+  {
+    "id": "huggingface/timm/mobilenetv3_small_100.lamb_in1k",
+    "name": "timm/mobilenetv3_small_100.lamb_in1k",
+    "provider": "huggingface",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "timm/mobilenetv3_small_100.lamb_in1k huggingface/timm/mobilenetv3_small_100.lamb_in1k huggingface image_generation image   "
   },
   {
     "id": "huggingface/laion/clap-htsat-fused",

@@ -2,10 +2,10 @@
   "providers": [
     {
       "name": "replicate",
-      "count": 218,
+      "count": 219,
       "modalities": {
         "video": 97,
-        "image": 89,
+        "image": 90,
         "audio": 32
       }
     },
