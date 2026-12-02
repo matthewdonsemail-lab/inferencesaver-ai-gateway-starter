@@ -2192,12 +2192,12 @@
     "tokens": "numz/seedvr2_comfyui huggingface/numz/seedvr2_comfyui huggingface video_generation video   "
   },
   {
-    "id": "huggingface/QuantStack/Wan2.2-Animate-14B-GGUF",
-    "name": "QuantStack/Wan2.2-Animate-14B-GGUF",
+    "id": "huggingface/Viggle/Viggle-Remake",
+    "name": "Viggle/Viggle-Remake",
     "provider": "huggingface",
     "modality": "video",
     "capability": "video_generation",
-    "tokens": "quantstack/wan2.2-animate-14b-gguf huggingface/quantstack/wan2.2-animate-14b-gguf huggingface video_generation video   "
+    "tokens": "viggle/viggle-remake huggingface/viggle/viggle-remake huggingface video_generation video   "
   },
   {
     "id": "huggingface/hexgrad/Kokoro-82M",
@@ -2336,12 +2336,12 @@
     "tokens": "timm/tf_efficientnetv2_s.in21k_ft_in1k huggingface/timm/tf_efficientnetv2_s.in21k_ft_in1k huggingface image_generation image   "
   },
   {
-    "id": "huggingface/timm/mobilenetv3_small_100.lamb_in1k",
-    "name": "timm/mobilenetv3_small_100.lamb_in1k",
+    "id": "huggingface/timm/resnet18.a1_in1k",
+    "name": "timm/resnet18.a1_in1k",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
-    "tokens": "timm/mobilenetv3_small_100.lamb_in1k huggingface/timm/mobilenetv3_small_100.lamb_in1k huggingface image_generation image   "
+    "tokens": "timm/resnet18.a1_in1k huggingface/timm/resnet18.a1_in1k huggingface image_generation image   "
   },
   {
     "id": "huggingface/laion/clap-htsat-fused",
