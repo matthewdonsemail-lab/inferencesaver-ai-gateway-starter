@@ -512,14 +512,6 @@
     "tokens": "wan-2.2-i2v-fast replicate/wan-video/wan-2.2-i2v-fast replicate video_generation video  480p 720p "
   },
   {
-    "id": "replicate/luma/modify-video",
-    "name": "modify-video",
-    "provider": "replicate",
-    "modality": "video",
-    "capability": "video_generation",
-    "tokens": "modify-video replicate/luma/modify-video replicate video_generation video  adhere_1 adhere_2 adhere_3 flex_1 flex_2 flex_3 reimagine_1 reimagine_2 reimagine_3 "
-  },
-  {
     "id": "replicate/ideogram-ai/ideogram-v2a",
     "name": "ideogram-v2a",
     "provider": "replicate",
@@ -558,22 +550,6 @@
     "modality": "image",
     "capability": "image_generation",
     "tokens": "kling-v4-image replicate/kwaivgi/kling-v4-image replicate image_generation image auto 1:1 16:9 9:16 4:3 3:4 3:2 2:3 21:9 2k 4k 8k "
-  },
-  {
-    "id": "replicate/luma/photon",
-    "name": "photon",
-    "provider": "replicate",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "photon replicate/luma/photon replicate image_generation image 1:1 3:4 4:3 9:16 16:9 9:21 21:9  "
-  },
-  {
-    "id": "replicate/luma/photon-flash",
-    "name": "photon-flash",
-    "provider": "replicate",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "photon-flash replicate/luma/photon-flash replicate image_generation image 1:1 3:4 4:3 9:16 16:9 9:21 21:9  "
   },
   {
     "id": "replicate/prunaai/hidream-l1-full",
