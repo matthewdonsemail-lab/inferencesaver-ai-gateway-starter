@@ -2096,12 +2096,12 @@
     "tokens": "black-forest-labs/flux-3-image-klein-comfy huggingface/black-forest-labs/flux-3-image-klein-comfy huggingface image_generation image   "
   },
   {
-    "id": "huggingface/lightx2v/Qwen-Image-Edit-2511-Lightning",
-    "name": "lightx2v/Qwen-Image-Edit-2511-Lightning",
+    "id": "huggingface/black-forest-labs/FLUX.2-klein-4b-fp8",
+    "name": "black-forest-labs/FLUX.2-klein-4b-fp8",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
-    "tokens": "lightx2v/qwen-image-edit-2511-lightning huggingface/lightx2v/qwen-image-edit-2511-lightning huggingface image_generation image   "
+    "tokens": "black-forest-labs/flux.2-klein-4b-fp8 huggingface/black-forest-labs/flux.2-klein-4b-fp8 huggingface image_generation image   "
   },
   {
     "id": "huggingface/Comfy-Org/Wan-2.2",
@@ -2288,12 +2288,12 @@
     "tokens": "mattmdjaga/segformer_b2_clothes huggingface/mattmdjaga/segformer_b2_clothes huggingface image_generation image   "
   },
   {
-    "id": "huggingface/briaai/RMBG-2.0",
-    "name": "briaai/RMBG-2.0",
+    "id": "huggingface/facebook/mask2former-swin-large-ade-semantic",
+    "name": "facebook/mask2former-swin-large-ade-semantic",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
-    "tokens": "briaai/rmbg-2.0 huggingface/briaai/rmbg-2.0 huggingface image_generation image   "
+    "tokens": "facebook/mask2former-swin-large-ade-semantic huggingface/facebook/mask2former-swin-large-ade-semantic huggingface image_generation image   "
   },
   {
     "id": "huggingface/google/vit-base-patch16-224",
