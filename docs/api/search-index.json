@@ -2144,12 +2144,12 @@
     "tokens": "t8star/vdn-minimax-h3-comfy huggingface/t8star/vdn-minimax-h3-comfy huggingface video_generation video   "
   },
   {
-    "id": "huggingface/Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
-    "name": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+    "id": "huggingface/alibaba-pai/Wan2.2-VACE-Fun-A14B",
+    "name": "alibaba-pai/Wan2.2-VACE-Fun-A14B",
     "provider": "huggingface",
     "modality": "video",
     "capability": "video_generation",
-    "tokens": "wan-ai/wan2.1-t2v-1.3b-diffusers huggingface/wan-ai/wan2.1-t2v-1.3b-diffusers huggingface video_generation video   "
+    "tokens": "alibaba-pai/wan2.2-vace-fun-a14b huggingface/alibaba-pai/wan2.2-vace-fun-a14b huggingface video_generation video   "
   },
   {
     "id": "huggingface/Efficient-Large-Model/Open-H3-Regenerate-2K",
@@ -2288,12 +2288,12 @@
     "tokens": "mattmdjaga/segformer_b2_clothes huggingface/mattmdjaga/segformer_b2_clothes huggingface image_generation image   "
   },
   {
-    "id": "huggingface/facebook/mask2former-swin-large-ade-semantic",
-    "name": "facebook/mask2former-swin-large-ade-semantic",
+    "id": "huggingface/nvidia/segformer-b2-finetuned-ade-512-512",
+    "name": "nvidia/segformer-b2-finetuned-ade-512-512",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
-    "tokens": "facebook/mask2former-swin-large-ade-semantic huggingface/facebook/mask2former-swin-large-ade-semantic huggingface image_generation image   "
+    "tokens": "nvidia/segformer-b2-finetuned-ade-512-512 huggingface/nvidia/segformer-b2-finetuned-ade-512-512 huggingface image_generation image   "
   },
   {
     "id": "huggingface/google/vit-base-patch16-224",
