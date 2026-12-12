@@ -2232,20 +2232,20 @@
     "tokens": "ai-coustics/quail-voice-focus huggingface/ai-coustics/quail-voice-focus huggingface audio_generation audio   "
   },
   {
-    "id": "huggingface/nvidia/bigvgan_v2_22khz_80band_256x",
-    "name": "nvidia/bigvgan_v2_22khz_80band_256x",
-    "provider": "huggingface",
-    "modality": "audio",
-    "capability": "audio_generation",
-    "tokens": "nvidia/bigvgan_v2_22khz_80band_256x huggingface/nvidia/bigvgan_v2_22khz_80band_256x huggingface audio_generation audio   "
-  },
-  {
     "id": "huggingface/nvidia/bigvgan_v2_44khz_128band_512x",
     "name": "nvidia/bigvgan_v2_44khz_128band_512x",
     "provider": "huggingface",
     "modality": "audio",
     "capability": "audio_generation",
     "tokens": "nvidia/bigvgan_v2_44khz_128band_512x huggingface/nvidia/bigvgan_v2_44khz_128band_512x huggingface audio_generation audio   "
+  },
+  {
+    "id": "huggingface/nvidia/bigvgan_v2_22khz_80band_256x",
+    "name": "nvidia/bigvgan_v2_22khz_80band_256x",
+    "provider": "huggingface",
+    "modality": "audio",
+    "capability": "audio_generation",
+    "tokens": "nvidia/bigvgan_v2_22khz_80band_256x huggingface/nvidia/bigvgan_v2_22khz_80band_256x huggingface audio_generation audio   "
   },
   {
     "id": "huggingface/argmaxinc/whisperkit-coreml",
@@ -2272,20 +2272,20 @@
     "tokens": "systran/faster-whisper-small huggingface/systran/faster-whisper-small huggingface audio_transcription audio   "
   },
   {
-    "id": "huggingface/ZhengPeng7/BiRefNet",
-    "name": "ZhengPeng7/BiRefNet",
-    "provider": "huggingface",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "zhengpeng7/birefnet huggingface/zhengpeng7/birefnet huggingface image_generation image   "
-  },
-  {
     "id": "huggingface/mattmdjaga/segformer_b2_clothes",
     "name": "mattmdjaga/segformer_b2_clothes",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "mattmdjaga/segformer_b2_clothes huggingface/mattmdjaga/segformer_b2_clothes huggingface image_generation image   "
+  },
+  {
+    "id": "huggingface/ZhengPeng7/BiRefNet",
+    "name": "ZhengPeng7/BiRefNet",
+    "provider": "huggingface",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "zhengpeng7/birefnet huggingface/zhengpeng7/birefnet huggingface image_generation image   "
   },
   {
     "id": "huggingface/nvidia/segformer-b2-finetuned-ade-512-512",
