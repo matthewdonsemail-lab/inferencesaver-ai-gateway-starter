@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generatedAt": "2026-12-14T07:30:40.485Z",
+  "generatedAt": "2026-12-15T09:47:35.804Z",
   "capabilities": [
     {
       "id": "huggingface/Comfy-Org/Qwen-Image-2.1",
@@ -17,24 +17,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:36.255Z"
-    },
-    {
-      "id": "huggingface/Comfy-Org/MiniMax-H3-Image",
-      "name": "Comfy-Org/MiniMax-H3-Image",
-      "provider": "huggingface",
-      "modelId": "Comfy-Org/MiniMax-H3-Image",
-      "modality": "image",
-      "capability": "image_generation",
-      "inputTypes": [
-        "text"
-      ],
-      "outputTypes": [
-        "image"
-      ],
-      "schemaUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image",
-      "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:36.320Z"
+      "lastSyncedAt": "2026-12-15T09:47:31.275Z"
     },
     {
       "id": "huggingface/Comfy-Org/Krea-2",
@@ -51,7 +34,24 @@
       ],
       "schemaUrl": "https://huggingface.co/Comfy-Org/Krea-2",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:36.383Z"
+      "lastSyncedAt": "2026-12-15T09:47:31.339Z"
+    },
+    {
+      "id": "huggingface/Comfy-Org/MiniMax-H3-Image",
+      "name": "Comfy-Org/MiniMax-H3-Image",
+      "provider": "huggingface",
+      "modelId": "Comfy-Org/MiniMax-H3-Image",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "schemaUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image",
+      "source": "huggingface",
+      "lastSyncedAt": "2026-12-15T09:47:31.399Z"
     },
     {
       "id": "huggingface/unsloth/Qwen-Image-Edit-2511-GGUF",
@@ -69,7 +69,7 @@
       ],
       "schemaUrl": "https://huggingface.co/unsloth/Qwen-Image-Edit-2511-GGUF",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:36.516Z"
+      "lastSyncedAt": "2026-12-15T09:47:31.533Z"
     },
     {
       "id": "huggingface/black-forest-labs/flux-3-image-klein-comfy",
@@ -87,7 +87,7 @@
       ],
       "schemaUrl": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:36.581Z"
+      "lastSyncedAt": "2026-12-15T09:47:31.598Z"
     },
     {
       "id": "huggingface/black-forest-labs/FLUX.2-klein-4b-fp8",
@@ -105,7 +105,7 @@
       ],
       "schemaUrl": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:36.643Z"
+      "lastSyncedAt": "2026-12-15T09:47:31.659Z"
     },
     {
       "id": "huggingface/Comfy-Org/Wan-2.2",
@@ -123,7 +123,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Comfy-Org/Wan-2.2",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:36.773Z"
+      "lastSyncedAt": "2026-12-15T09:47:31.782Z"
     },
     {
       "id": "huggingface/Lightricks/LTX-2.5",
@@ -141,7 +141,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Lightricks/LTX-2.5",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:36.839Z"
+      "lastSyncedAt": "2026-12-15T09:47:31.851Z"
     },
     {
       "id": "huggingface/Lightricks/LTX-Video",
@@ -159,7 +159,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Lightricks/LTX-Video",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:36.904Z"
+      "lastSyncedAt": "2026-12-15T09:47:31.914Z"
     },
     {
       "id": "huggingface/QuantStack/Wan2.2-TI2V-5B-GGUF",
@@ -176,7 +176,7 @@
       ],
       "schemaUrl": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.077Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.041Z"
     },
     {
       "id": "huggingface/t8star/Vdn-Minimax-H3-Comfy",
@@ -193,7 +193,7 @@
       ],
       "schemaUrl": "https://huggingface.co/t8star/Vdn-Minimax-H3-Comfy",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.140Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.102Z"
     },
     {
       "id": "huggingface/alibaba-pai/Wan2.2-VACE-Fun-A14B",
@@ -210,7 +210,7 @@
       ],
       "schemaUrl": "https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.203Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.168Z"
     },
     {
       "id": "huggingface/Efficient-Large-Model/Open-H3-Regenerate-2K",
@@ -228,7 +228,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.329Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.293Z"
     },
     {
       "id": "huggingface/numz/SeedVR2_comfyUI",
@@ -246,7 +246,7 @@
       ],
       "schemaUrl": "https://huggingface.co/numz/SeedVR2_comfyUI",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.389Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.353Z"
     },
     {
       "id": "huggingface/QuantStack/Wan2.2-Animate-14B-GGUF",
@@ -264,7 +264,7 @@
       ],
       "schemaUrl": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.539Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.415Z"
     },
     {
       "id": "huggingface/hexgrad/Kokoro-82M",
@@ -281,7 +281,7 @@
       ],
       "schemaUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.672Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.546Z"
     },
     {
       "id": "huggingface/audio-cpp/audio.cpp-gguf",
@@ -298,7 +298,7 @@
       ],
       "schemaUrl": "https://huggingface.co/audio-cpp/audio.cpp-gguf",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.737Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.642Z"
     },
     {
       "id": "huggingface/coqui/XTTS-v2",
@@ -315,7 +315,7 @@
       ],
       "schemaUrl": "https://huggingface.co/coqui/XTTS-v2",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.805Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.702Z"
     },
     {
       "id": "huggingface/facebook/musicgen-medium",
@@ -332,7 +332,7 @@
       ],
       "schemaUrl": "https://huggingface.co/facebook/musicgen-medium",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.936Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.832Z"
     },
     {
       "id": "huggingface/Comfy-Org/ACE-Step-1.5",
@@ -349,7 +349,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Comfy-Org/ACE-Step-1.5",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:37.998Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.893Z"
     },
     {
       "id": "huggingface/audio-cpp/MiniMax-Music3-GGUF",
@@ -366,7 +366,7 @@
       ],
       "schemaUrl": "https://huggingface.co/audio-cpp/MiniMax-Music3-GGUF",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.061Z"
+      "lastSyncedAt": "2026-12-15T09:47:32.955Z"
     },
     {
       "id": "huggingface/ai-coustics/quail-voice-focus",
@@ -383,7 +383,7 @@
       ],
       "schemaUrl": "https://huggingface.co/ai-coustics/quail-voice-focus",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.193Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.088Z"
     },
     {
       "id": "huggingface/nvidia/bigvgan_v2_44khz_128band_512x",
@@ -400,7 +400,7 @@
       ],
       "schemaUrl": "https://huggingface.co/nvidia/bigvgan_v2_44khz_128band_512x",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.255Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.150Z"
     },
     {
       "id": "huggingface/nvidia/bigvgan_v2_22khz_80band_256x",
@@ -417,7 +417,7 @@
       ],
       "schemaUrl": "https://huggingface.co/nvidia/bigvgan_v2_22khz_80band_256x",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.320Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.213Z"
     },
     {
       "id": "huggingface/argmaxinc/whisperkit-coreml",
@@ -434,7 +434,7 @@
       ],
       "schemaUrl": "https://huggingface.co/argmaxinc/whisperkit-coreml",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.456Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.350Z"
     },
     {
       "id": "huggingface/jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
@@ -451,7 +451,7 @@
       ],
       "schemaUrl": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.519Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.413Z"
     },
     {
       "id": "huggingface/Systran/faster-whisper-small",
@@ -468,7 +468,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Systran/faster-whisper-small",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.582Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.476Z"
     },
     {
       "id": "huggingface/mattmdjaga/segformer_b2_clothes",
@@ -485,7 +485,7 @@
       ],
       "schemaUrl": "https://huggingface.co/mattmdjaga/segformer_b2_clothes",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.717Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.607Z"
     },
     {
       "id": "huggingface/ZhengPeng7/BiRefNet",
@@ -502,7 +502,7 @@
       ],
       "schemaUrl": "https://huggingface.co/ZhengPeng7/BiRefNet",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.781Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.670Z"
     },
     {
       "id": "huggingface/nvidia/segformer-b2-finetuned-ade-512-512",
@@ -519,7 +519,7 @@
       ],
       "schemaUrl": "https://huggingface.co/nvidia/segformer-b2-finetuned-ade-512-512",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:38.888Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.730Z"
     },
     {
       "id": "huggingface/google/vit-base-patch16-224",
@@ -536,7 +536,7 @@
       ],
       "schemaUrl": "https://huggingface.co/google/vit-base-patch16-224",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:39.022Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.869Z"
     },
     {
       "id": "huggingface/timm/tf_efficientnetv2_s.in21k_ft_in1k",
@@ -553,7 +553,7 @@
       ],
       "schemaUrl": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:39.083Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.931Z"
     },
     {
       "id": "huggingface/timm/efficientnetv2_rw_s.ra2_in1k",
@@ -570,7 +570,7 @@
       ],
       "schemaUrl": "https://huggingface.co/timm/efficientnetv2_rw_s.ra2_in1k",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:39.143Z"
+      "lastSyncedAt": "2026-12-15T09:47:33.991Z"
     },
     {
       "id": "huggingface/laion/clap-htsat-fused",
@@ -587,7 +587,7 @@
       ],
       "schemaUrl": "https://huggingface.co/laion/clap-htsat-fused",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:39.273Z"
+      "lastSyncedAt": "2026-12-15T09:47:34.124Z"
     },
     {
       "id": "huggingface/audeering/wav2vec2-large-robust-24-ft-age-gender",
@@ -604,7 +604,7 @@
       ],
       "schemaUrl": "https://huggingface.co/audeering/wav2vec2-large-robust-24-ft-age-gender",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:39.335Z"
+      "lastSyncedAt": "2026-12-15T09:47:34.185Z"
     },
     {
       "id": "huggingface/MIT/ast-finetuned-audioset-10-10-0.4593",
@@ -621,7 +621,7 @@
       ],
       "schemaUrl": "https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-14T07:30:39.398Z"
+      "lastSyncedAt": "2026-12-15T09:47:34.247Z"
     }
   ],
   "count": 36

@@ -2064,20 +2064,20 @@
     "tokens": "comfy-org/qwen-image-2.1 huggingface/comfy-org/qwen-image-2.1 huggingface image_generation image   "
   },
   {
-    "id": "huggingface/Comfy-Org/MiniMax-H3-Image",
-    "name": "Comfy-Org/MiniMax-H3-Image",
-    "provider": "huggingface",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "comfy-org/minimax-h3-image huggingface/comfy-org/minimax-h3-image huggingface image_generation image   "
-  },
-  {
     "id": "huggingface/Comfy-Org/Krea-2",
     "name": "Comfy-Org/Krea-2",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "comfy-org/krea-2 huggingface/comfy-org/krea-2 huggingface image_generation image   "
+  },
+  {
+    "id": "huggingface/Comfy-Org/MiniMax-H3-Image",
+    "name": "Comfy-Org/MiniMax-H3-Image",
+    "provider": "huggingface",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "comfy-org/minimax-h3-image huggingface/comfy-org/minimax-h3-image huggingface image_generation image   "
   },
   {
     "id": "huggingface/unsloth/Qwen-Image-Edit-2511-GGUF",
