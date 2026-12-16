@@ -1072,14 +1072,6 @@
     "tokens": "sdxl replicate/stability-ai/sdxl replicate image_generation image   "
   },
   {
-    "id": "replicate/stability-ai/stable-diffusion-3.5-large",
-    "name": "stable-diffusion-3.5-large",
-    "provider": "replicate",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "stable-diffusion-3.5-large replicate/stability-ai/stable-diffusion-3.5-large replicate image_generation image 16:9 1:1 21:9 2:3 3:2 4:5 5:4 9:16 9:21  webp jpg png"
-  },
-  {
     "id": "replicate/black-forest-labs/flux-1.1-pro-ultra",
     "name": "flux-1.1-pro-ultra",
     "provider": "replicate",
@@ -1176,28 +1168,12 @@
     "tokens": "proteus-v0.2 replicate/datacte/proteus-v0.2 replicate image_generation image   "
   },
   {
-    "id": "replicate/stability-ai/stable-diffusion-3.5-medium",
-    "name": "stable-diffusion-3.5-medium",
-    "provider": "replicate",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "stable-diffusion-3.5-medium replicate/stability-ai/stable-diffusion-3.5-medium replicate image_generation image 16:9 1:1 21:9 2:3 3:2 4:5 5:4 9:16 9:21  webp jpg png"
-  },
-  {
     "id": "replicate/black-forest-labs/flux-schnell",
     "name": "flux-schnell",
     "provider": "replicate",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "flux-schnell replicate/black-forest-labs/flux-schnell replicate image_generation image 1:1 16:9 21:9 3:2 2:3 4:5 5:4 3:4 4:3 9:16 9:21  webp jpg png"
-  },
-  {
-    "id": "replicate/stability-ai/stable-diffusion-3.5-large-turbo",
-    "name": "stable-diffusion-3.5-large-turbo",
-    "provider": "replicate",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "stable-diffusion-3.5-large-turbo replicate/stability-ai/stable-diffusion-3.5-large-turbo replicate image_generation image 16:9 1:1 21:9 2:3 3:2 4:5 5:4 9:16 9:21  webp jpg png"
   },
   {
     "id": "replicate/recraft-ai/recraft-v3",
