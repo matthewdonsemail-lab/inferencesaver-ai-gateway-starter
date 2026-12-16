@@ -144,6 +144,14 @@
     "tokens": "gemini-omni-1.2-flash replicate/google/gemini-omni-1.2-flash replicate video_generation video 16:9 9:16 360p 720p 1080p 4k "
   },
   {
+    "id": "replicate/kwaivgi/kling-v4.5-preview",
+    "name": "kling-v4.5-preview",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "kling-v4.5-preview replicate/kwaivgi/kling-v4.5-preview replicate video_generation video 16:9 9:16 1:1 21:9 480p 1080p "
+  },
+  {
     "id": "replicate/kwaivgi/kling-v4-flash",
     "name": "kling-v4-flash",
     "provider": "replicate",
@@ -1728,22 +1736,6 @@
     "tokens": "speech-2.8-turbo replicate/minimax/speech-2.8-turbo replicate motion_control video   mp3 wav flac pcm"
   },
   {
-    "id": "replicate/inworld/realtime-tts-1.5-mini",
-    "name": "realtime-tts-1.5-mini",
-    "provider": "replicate",
-    "modality": "audio",
-    "capability": "audio_generation",
-    "tokens": "realtime-tts-1.5-mini replicate/inworld/realtime-tts-1.5-mini replicate audio_generation audio   mp3 wav ogg_opus flac"
-  },
-  {
-    "id": "replicate/inworld/realtime-tts-1.5-max",
-    "name": "realtime-tts-1.5-max",
-    "provider": "replicate",
-    "modality": "video",
-    "capability": "motion_control",
-    "tokens": "realtime-tts-1.5-max replicate/inworld/realtime-tts-1.5-max replicate motion_control video   mp3 wav ogg_opus flac"
-  },
-  {
     "id": "replicate/elevenlabs/v3",
     "name": "v3",
     "provider": "replicate",
@@ -2136,20 +2128,20 @@
     "tokens": "quantstack/wan2.2-ti2v-5b-gguf huggingface/quantstack/wan2.2-ti2v-5b-gguf huggingface video_generation video   "
   },
   {
-    "id": "huggingface/t8star/Vdn-Minimax-H3-Comfy",
-    "name": "t8star/Vdn-Minimax-H3-Comfy",
-    "provider": "huggingface",
-    "modality": "video",
-    "capability": "video_generation",
-    "tokens": "t8star/vdn-minimax-h3-comfy huggingface/t8star/vdn-minimax-h3-comfy huggingface video_generation video   "
-  },
-  {
     "id": "huggingface/alibaba-pai/Wan2.2-VACE-Fun-A14B",
     "name": "alibaba-pai/Wan2.2-VACE-Fun-A14B",
     "provider": "huggingface",
     "modality": "video",
     "capability": "video_generation",
     "tokens": "alibaba-pai/wan2.2-vace-fun-a14b huggingface/alibaba-pai/wan2.2-vace-fun-a14b huggingface video_generation video   "
+  },
+  {
+    "id": "huggingface/t8star/Vdn-Minimax-H3-Comfy",
+    "name": "t8star/Vdn-Minimax-H3-Comfy",
+    "provider": "huggingface",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "t8star/vdn-minimax-h3-comfy huggingface/t8star/vdn-minimax-h3-comfy huggingface video_generation video   "
   },
   {
     "id": "huggingface/Efficient-Large-Model/Open-H3-Regenerate-2K",
