@@ -2104,20 +2104,20 @@
     "tokens": "quantstack/wan2.2-ti2v-5b-gguf huggingface/quantstack/wan2.2-ti2v-5b-gguf huggingface video_generation video   "
   },
   {
+    "id": "huggingface/unsloth/Wan2.2-TI2V-5B-GGUF",
+    "name": "unsloth/Wan2.2-TI2V-5B-GGUF",
+    "provider": "huggingface",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "unsloth/wan2.2-ti2v-5b-gguf huggingface/unsloth/wan2.2-ti2v-5b-gguf huggingface video_generation video   "
+  },
+  {
     "id": "huggingface/alibaba-pai/Wan2.2-VACE-Fun-A14B",
     "name": "alibaba-pai/Wan2.2-VACE-Fun-A14B",
     "provider": "huggingface",
     "modality": "video",
     "capability": "video_generation",
     "tokens": "alibaba-pai/wan2.2-vace-fun-a14b huggingface/alibaba-pai/wan2.2-vace-fun-a14b huggingface video_generation video   "
-  },
-  {
-    "id": "huggingface/t8star/Vdn-Minimax-H3-Comfy",
-    "name": "t8star/Vdn-Minimax-H3-Comfy",
-    "provider": "huggingface",
-    "modality": "video",
-    "capability": "video_generation",
-    "tokens": "t8star/vdn-minimax-h3-comfy huggingface/t8star/vdn-minimax-h3-comfy huggingface video_generation video   "
   },
   {
     "id": "huggingface/Efficient-Large-Model/Open-H3-Regenerate-2K",
