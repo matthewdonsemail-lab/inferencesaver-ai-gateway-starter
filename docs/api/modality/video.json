@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generatedAt": "2026-12-18T04:39:34.990Z",
+  "generatedAt": "2026-12-18T12:15:58.960Z",
   "capabilities": [
     {
       "id": "inferencesaver/agnes-video-v2.0",
@@ -251,7 +251,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/google/gemini-omni-1.2-flash/predictions",
       "schemaUrl": "https://replicate.com/google/gemini-omni-1.2-flash",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.706Z"
     },
     {
       "id": "replicate/kwaivgi/kling-v4.5-preview",
@@ -281,7 +281,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/kwaivgi/kling-v4.5-preview/predictions",
       "schemaUrl": "https://replicate.com/kwaivgi/kling-v4.5-preview",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/kwaivgi/kling-v4-flash",
@@ -307,7 +307,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/kwaivgi/kling-v4-flash/predictions",
       "schemaUrl": "https://replicate.com/kwaivgi/kling-v4-flash",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/wan-video/wan-2.7-i2v",
@@ -331,7 +331,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.7-i2v/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.7-i2v",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/open-mmlab/pia",
@@ -351,7 +351,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/open-mmlab/pia/predictions",
       "schemaUrl": "https://replicate.com/open-mmlab/pia",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/wan-video/wan-2.7-r2v",
@@ -382,7 +382,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.7-r2v/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.7-r2v",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/veed/fabric-1.0",
@@ -405,7 +405,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/veed/fabric-1.0/predictions",
       "schemaUrl": "https://replicate.com/veed/fabric-1.0",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/fofr/tooncrafter",
@@ -424,7 +424,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/fofr/tooncrafter/predictions",
       "schemaUrl": "https://replicate.com/fofr/tooncrafter",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/minimax/hailuo-2.3",
@@ -451,7 +451,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/hailuo-2.3/predictions",
       "schemaUrl": "https://replicate.com/minimax/hailuo-2.3",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/lightricks/ltx-video",
@@ -497,7 +497,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/lightricks/ltx-video/predictions",
       "schemaUrl": "https://replicate.com/lightricks/ltx-video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/bytedance/seedance-2.0",
@@ -532,7 +532,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedance-2.0/predictions",
       "schemaUrl": "https://replicate.com/bytedance/seedance-2.0",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/wan-video/wan-2.5-i2v-fast",
@@ -559,7 +559,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.5-i2v-fast/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.5-i2v-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.707Z"
     },
     {
       "id": "replicate/wan-video/wan-2.5-i2v",
@@ -587,7 +587,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.5-i2v/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.5-i2v",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/kwaivgi/kling-v2.5-turbo-pro",
@@ -615,7 +615,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/kwaivgi/kling-v2.5-turbo-pro/predictions",
       "schemaUrl": "https://replicate.com/kwaivgi/kling-v2.5-turbo-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/bytedance/seedance-1-pro-fast",
@@ -649,7 +649,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedance-1-pro-fast/predictions",
       "schemaUrl": "https://replicate.com/bytedance/seedance-1-pro-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/alibaba/happyhorse-1.0",
@@ -694,7 +694,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/alibaba/happyhorse-1.0/predictions",
       "schemaUrl": "https://replicate.com/alibaba/happyhorse-1.0",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/wavespeedai/wan-2.1-i2v-720p",
@@ -727,7 +727,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wavespeedai/wan-2.1-i2v-720p/predictions",
       "schemaUrl": "https://replicate.com/wavespeedai/wan-2.1-i2v-720p",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/minimax/hailuo-2.3-fast",
@@ -754,7 +754,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/hailuo-2.3-fast/predictions",
       "schemaUrl": "https://replicate.com/minimax/hailuo-2.3-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.475Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/prunaai/p-video-animate",
@@ -777,7 +777,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/p-video-animate/predictions",
       "schemaUrl": "https://replicate.com/prunaai/p-video-animate",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/luma/ray-3.2",
@@ -813,7 +813,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/luma/ray-3.2/predictions",
       "schemaUrl": "https://replicate.com/luma/ray-3.2",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/wavespeedai/wan-2.1-i2v-480p",
@@ -846,7 +846,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wavespeedai/wan-2.1-i2v-480p/predictions",
       "schemaUrl": "https://replicate.com/wavespeedai/wan-2.1-i2v-480p",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/alibaba/happyhorse-1.1",
@@ -891,7 +891,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/alibaba/happyhorse-1.1/predictions",
       "schemaUrl": "https://replicate.com/alibaba/happyhorse-1.1",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/lightricks/ltx-video-0.9.7",
@@ -910,7 +910,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/lightricks/ltx-video-0.9.7/predictions",
       "schemaUrl": "https://replicate.com/lightricks/ltx-video-0.9.7",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/google/veo-3.1",
@@ -942,7 +942,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/google/veo-3.1/predictions",
       "schemaUrl": "https://replicate.com/google/veo-3.1",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/google/veo-3.1-fast",
@@ -974,7 +974,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/google/veo-3.1-fast/predictions",
       "schemaUrl": "https://replicate.com/google/veo-3.1-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/prunaai/p-video",
@@ -1007,7 +1007,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/p-video/predictions",
       "schemaUrl": "https://replicate.com/prunaai/p-video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/prunaai/p-video-avatar",
@@ -1030,7 +1030,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/p-video-avatar/predictions",
       "schemaUrl": "https://replicate.com/prunaai/p-video-avatar",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/lightricks/ltx-video-0.9.7-distilled",
@@ -1058,7 +1058,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/lightricks/ltx-video-0.9.7-distilled/predictions",
       "schemaUrl": "https://replicate.com/lightricks/ltx-video-0.9.7-distilled",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/bytedance/seedance-2.0-fast",
@@ -1091,7 +1091,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedance-2.0-fast/predictions",
       "schemaUrl": "https://replicate.com/bytedance/seedance-2.0-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.708Z"
     },
     {
       "id": "replicate/leonardoai/motion-2.0",
@@ -1116,7 +1116,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/leonardoai/motion-2.0/predictions",
       "schemaUrl": "https://replicate.com/leonardoai/motion-2.0",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/pixverse/pixverse-v6-max",
@@ -1152,7 +1152,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/pixverse/pixverse-v6-max/predictions",
       "schemaUrl": "https://replicate.com/pixverse/pixverse-v6-max",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/prunaai/p-video-2-pro-reference",
@@ -1192,7 +1192,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/p-video-2-pro-reference/predictions",
       "schemaUrl": "https://replicate.com/prunaai/p-video-2-pro-reference",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/minimax/video-01-live",
@@ -1211,7 +1211,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/video-01-live/predictions",
       "schemaUrl": "https://replicate.com/minimax/video-01-live",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/minimax/video-01-director",
@@ -1230,7 +1230,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/video-01-director/predictions",
       "schemaUrl": "https://replicate.com/minimax/video-01-director",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/minimax/video-01",
@@ -1249,7 +1249,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/video-01/predictions",
       "schemaUrl": "https://replicate.com/minimax/video-01",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/runwayml/gen-4.5",
@@ -1280,7 +1280,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/runwayml/gen-4.5/predictions",
       "schemaUrl": "https://replicate.com/runwayml/gen-4.5",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/prunaai/p-video-2-pro-avatar",
@@ -1306,7 +1306,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/p-video-2-pro-avatar/predictions",
       "schemaUrl": "https://replicate.com/prunaai/p-video-2-pro-avatar",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/kwaivgi/kling-v3-video",
@@ -1341,7 +1341,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/kwaivgi/kling-v3-video/predictions",
       "schemaUrl": "https://replicate.com/kwaivgi/kling-v3-video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/kwaivgi/kling-v4.0",
@@ -1371,7 +1371,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/kwaivgi/kling-v4.0/predictions",
       "schemaUrl": "https://replicate.com/kwaivgi/kling-v4.0",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/pixverse/pixverse-v4",
@@ -1407,7 +1407,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/pixverse/pixverse-v4/predictions",
       "schemaUrl": "https://replicate.com/pixverse/pixverse-v4",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/kwaivgi/kling-v3-omni-video",
@@ -1442,7 +1442,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/kwaivgi/kling-v3-omni-video/predictions",
       "schemaUrl": "https://replicate.com/kwaivgi/kling-v3-omni-video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/vidu/q3-pro",
@@ -1474,7 +1474,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/vidu/q3-pro/predictions",
       "schemaUrl": "https://replicate.com/vidu/q3-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/xai/grok-imagine-video",
@@ -1508,7 +1508,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/xai/grok-imagine-video/predictions",
       "schemaUrl": "https://replicate.com/xai/grok-imagine-video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/bytedance/seedance-1-lite",
@@ -1542,7 +1542,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedance-1-lite/predictions",
       "schemaUrl": "https://replicate.com/bytedance/seedance-1-lite",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/bytedance/seedance-1-pro",
@@ -1576,7 +1576,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedance-1-pro/predictions",
       "schemaUrl": "https://replicate.com/bytedance/seedance-1-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/minimax/hailuo-02",
@@ -1604,7 +1604,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/hailuo-02/predictions",
       "schemaUrl": "https://replicate.com/minimax/hailuo-02",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/wan-video/wan-2.2-i2v-a14b",
@@ -1627,7 +1627,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.2-i2v-a14b/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.2-i2v-a14b",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/wan-video/wan-2.2-i2v-fast",
@@ -1650,7 +1650,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.2-i2v-fast/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.2-i2v-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:30.476Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.709Z"
     },
     {
       "id": "replicate/wavespeedai/wan-2.1-t2v-480p",
@@ -1683,7 +1683,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wavespeedai/wan-2.1-t2v-480p/predictions",
       "schemaUrl": "https://replicate.com/wavespeedai/wan-2.1-t2v-480p",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/meta/sam-2-video",
@@ -1707,7 +1707,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/meta/sam-2-video/predictions",
       "schemaUrl": "https://replicate.com/meta/sam-2-video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/wan-video/wan-2.1-1.3b",
@@ -1733,7 +1733,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.1-1.3b/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.1-1.3b",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/andreasjansson/tile-morph",
@@ -1752,7 +1752,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/andreasjansson/tile-morph/predictions",
       "schemaUrl": "https://replicate.com/andreasjansson/tile-morph",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/zsxkib/hunyuan-video2video",
@@ -1771,7 +1771,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/zsxkib/hunyuan-video2video/predictions",
       "schemaUrl": "https://replicate.com/zsxkib/hunyuan-video2video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/pixverse/pixverse-v4.5",
@@ -1807,7 +1807,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/pixverse/pixverse-v4.5/predictions",
       "schemaUrl": "https://replicate.com/pixverse/pixverse-v4.5",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/wavespeedai/wan-2.1-t2v-720p",
@@ -1840,7 +1840,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wavespeedai/wan-2.1-t2v-720p/predictions",
       "schemaUrl": "https://replicate.com/wavespeedai/wan-2.1-t2v-720p",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/pixverse/pixverse-v5.6",
@@ -1875,7 +1875,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/pixverse/pixverse-v5.6/predictions",
       "schemaUrl": "https://replicate.com/pixverse/pixverse-v5.6",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/wan-video/wan-2.2-t2v-fast",
@@ -1902,7 +1902,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.2-t2v-fast/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.2-t2v-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/fofr/not-real",
@@ -1921,7 +1921,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/fofr/not-real/predictions",
       "schemaUrl": "https://replicate.com/fofr/not-real",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/alibaba/wan-3",
@@ -1953,7 +1953,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/alibaba/wan-3/predictions",
       "schemaUrl": "https://replicate.com/alibaba/wan-3",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/wan-video/wan-2.5-t2v-fast",
@@ -1976,7 +1976,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.5-t2v-fast/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.5-t2v-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/kwaivgi/kling-v2.6",
@@ -2004,7 +2004,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/kwaivgi/kling-v2.6/predictions",
       "schemaUrl": "https://replicate.com/kwaivgi/kling-v2.6",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/pixverse/pixverse-v6",
@@ -2040,7 +2040,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/pixverse/pixverse-v6/predictions",
       "schemaUrl": "https://replicate.com/pixverse/pixverse-v6",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/pixverse/pixverse-v5",
@@ -2074,7 +2074,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/pixverse/pixverse-v5/predictions",
       "schemaUrl": "https://replicate.com/pixverse/pixverse-v5",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/wan-video/wan-2.5-t2v",
@@ -2097,7 +2097,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.5-t2v/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.5-t2v",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/xai/grok-imagine-video-1.5",
@@ -2131,7 +2131,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/xai/grok-imagine-video-1.5/predictions",
       "schemaUrl": "https://replicate.com/xai/grok-imagine-video-1.5",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/kwaivgi/kling-o1",
@@ -2173,7 +2173,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/kwaivgi/kling-o1/predictions",
       "schemaUrl": "https://replicate.com/kwaivgi/kling-o1",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/bytedance/dreamactor-m2.0",
@@ -2192,7 +2192,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/dreamactor-m2.0/predictions",
       "schemaUrl": "https://replicate.com/bytedance/dreamactor-m2.0",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/lucataco/hotshot-xl",
@@ -2211,7 +2211,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/lucataco/hotshot-xl/predictions",
       "schemaUrl": "https://replicate.com/lucataco/hotshot-xl",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/arielreplicate/deoldify_video",
@@ -2230,7 +2230,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/arielreplicate/deoldify_video/predictions",
       "schemaUrl": "https://replicate.com/arielreplicate/deoldify_video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/cjwbw/text2video-zero",
@@ -2249,7 +2249,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/cjwbw/text2video-zero/predictions",
       "schemaUrl": "https://replicate.com/cjwbw/text2video-zero",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/zsxkib/pyramid-flow",
@@ -2269,7 +2269,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/zsxkib/pyramid-flow/predictions",
       "schemaUrl": "https://replicate.com/zsxkib/pyramid-flow",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/anotherjesse/zeroscope-v2-xl",
@@ -2294,7 +2294,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/anotherjesse/zeroscope-v2-xl/predictions",
       "schemaUrl": "https://replicate.com/anotherjesse/zeroscope-v2-xl",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/minimax/h3-highspeed",
@@ -2335,7 +2335,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/h3-highspeed/predictions",
       "schemaUrl": "https://replicate.com/minimax/h3-highspeed",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/ali-vilab/i2vgen-xl",
@@ -2354,7 +2354,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ali-vilab/i2vgen-xl/predictions",
       "schemaUrl": "https://replicate.com/ali-vilab/i2vgen-xl",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/minimax/h3-lite",
@@ -2399,7 +2399,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/h3-lite/predictions",
       "schemaUrl": "https://replicate.com/minimax/h3-lite",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/zsxkib/animatediff-prompt-travel",
@@ -2430,7 +2430,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/zsxkib/animatediff-prompt-travel/predictions",
       "schemaUrl": "https://replicate.com/zsxkib/animatediff-prompt-travel",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/cjwbw/controlvideo",
@@ -2449,7 +2449,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/cjwbw/controlvideo/predictions",
       "schemaUrl": "https://replicate.com/cjwbw/controlvideo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/cjwbw/damo-text-to-video",
@@ -2468,7 +2468,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/cjwbw/damo-text-to-video/predictions",
       "schemaUrl": "https://replicate.com/cjwbw/damo-text-to-video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/lucataco/animate-diff",
@@ -2487,7 +2487,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/lucataco/animate-diff/predictions",
       "schemaUrl": "https://replicate.com/lucataco/animate-diff",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.334Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/zsxkib/animatediff-illusions",
@@ -2518,7 +2518,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/zsxkib/animatediff-illusions/predictions",
       "schemaUrl": "https://replicate.com/zsxkib/animatediff-illusions",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/arielreplicate/stable_diffusion_infinite_zoom",
@@ -2541,7 +2541,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/arielreplicate/stable_diffusion_infinite_zoom/predictions",
       "schemaUrl": "https://replicate.com/arielreplicate/stable_diffusion_infinite_zoom",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/arielreplicate/robust_video_matting",
@@ -2560,7 +2560,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/arielreplicate/robust_video_matting/predictions",
       "schemaUrl": "https://replicate.com/arielreplicate/robust_video_matting",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/genmoai/mochi-1",
@@ -2579,7 +2579,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/genmoai/mochi-1/predictions",
       "schemaUrl": "https://replicate.com/genmoai/mochi-1",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/pollinations/real-basicvsr-video-superresolution",
@@ -2598,7 +2598,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/pollinations/real-basicvsr-video-superresolution/predictions",
       "schemaUrl": "https://replicate.com/pollinations/real-basicvsr-video-superresolution",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/cjwbw/videocrafter",
@@ -2617,7 +2617,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/cjwbw/videocrafter/predictions",
       "schemaUrl": "https://replicate.com/cjwbw/videocrafter",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/zsxkib/animate-diff",
@@ -2647,7 +2647,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/zsxkib/animate-diff/predictions",
       "schemaUrl": "https://replicate.com/zsxkib/animate-diff",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/tencent/hunyuan-video",
@@ -2667,7 +2667,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/tencent/hunyuan-video/predictions",
       "schemaUrl": "https://replicate.com/tencent/hunyuan-video",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/cuuupid/cogvideox-5b",
@@ -2686,7 +2686,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/cuuupid/cogvideox-5b/predictions",
       "schemaUrl": "https://replicate.com/cuuupid/cogvideox-5b",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/fofr/video-morpher",
@@ -2726,7 +2726,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/fofr/video-morpher/predictions",
       "schemaUrl": "https://replicate.com/fofr/video-morpher",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:33.335Z"
+      "lastSyncedAt": "2026-12-18T12:15:57.948Z"
     },
     {
       "id": "replicate/minimax/speech-02-turbo",
@@ -2751,7 +2751,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/speech-02-turbo/predictions",
       "schemaUrl": "https://replicate.com/minimax/speech-02-turbo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:34.890Z"
+      "lastSyncedAt": "2026-12-18T12:15:58.922Z"
     },
     {
       "id": "replicate/minimax/speech-02-hd",
@@ -2776,7 +2776,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/speech-02-hd/predictions",
       "schemaUrl": "https://replicate.com/minimax/speech-02-hd",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:34.890Z"
+      "lastSyncedAt": "2026-12-18T12:15:58.922Z"
     },
     {
       "id": "replicate/resemble-ai/chatterbox-multilingual",
@@ -2795,7 +2795,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/resemble-ai/chatterbox-multilingual/predictions",
       "schemaUrl": "https://replicate.com/resemble-ai/chatterbox-multilingual",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:34.890Z"
+      "lastSyncedAt": "2026-12-18T12:15:58.922Z"
     },
     {
       "id": "replicate/resemble-ai/chatterbox",
@@ -2814,7 +2814,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/resemble-ai/chatterbox/predictions",
       "schemaUrl": "https://replicate.com/resemble-ai/chatterbox",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:34.890Z"
+      "lastSyncedAt": "2026-12-18T12:15:58.922Z"
     },
     {
       "id": "replicate/minimax/speech-2.8-turbo",
@@ -2839,7 +2839,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/speech-2.8-turbo/predictions",
       "schemaUrl": "https://replicate.com/minimax/speech-2.8-turbo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:34.890Z"
+      "lastSyncedAt": "2026-12-18T12:15:58.922Z"
     },
     {
       "id": "replicate/minimax/speech-2.8-hd",
@@ -2864,7 +2864,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/speech-2.8-hd/predictions",
       "schemaUrl": "https://replicate.com/minimax/speech-2.8-hd",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:34.890Z"
+      "lastSyncedAt": "2026-12-18T12:15:58.922Z"
     },
     {
       "id": "replicate/minimax/speech-2.6-turbo",
@@ -2889,7 +2889,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/speech-2.6-turbo/predictions",
       "schemaUrl": "https://replicate.com/minimax/speech-2.6-turbo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-18T04:39:34.890Z"
+      "lastSyncedAt": "2026-12-18T12:15:58.922Z"
     },
     {
       "id": "fala/fal-ai/minimax-video",
@@ -2919,7 +2919,7 @@
       "endpointUrl": "https://fal.run/fal-ai/minimax-video",
       "schemaUrl": "https://fal.ai/models/fal-ai/minimax-video",
       "source": "fala",
-      "lastSyncedAt": "2026-12-18T04:39:29.492Z"
+      "lastSyncedAt": "2026-12-18T12:15:54.860Z"
     },
     {
       "id": "fala/fal-ai/cogvideox-5b",
@@ -2949,7 +2949,7 @@
       "endpointUrl": "https://fal.run/fal-ai/cogvideox-5b",
       "schemaUrl": "https://fal.ai/models/fal-ai/cogvideox-5b",
       "source": "fala",
-      "lastSyncedAt": "2026-12-18T04:39:29.492Z"
+      "lastSyncedAt": "2026-12-18T12:15:54.860Z"
     },
     {
       "id": "fala/fal-ai/hunyuan-video",
@@ -2979,7 +2979,7 @@
       "endpointUrl": "https://fal.run/fal-ai/hunyuan-video",
       "schemaUrl": "https://fal.ai/models/fal-ai/hunyuan-video",
       "source": "fala",
-      "lastSyncedAt": "2026-12-18T04:39:29.492Z"
+      "lastSyncedAt": "2026-12-18T12:15:54.860Z"
     },
     {
       "id": "fala/fal-ai/kling-video",
@@ -3011,7 +3011,7 @@
       "endpointUrl": "https://fal.run/fal-ai/kling-video",
       "schemaUrl": "https://fal.ai/models/fal-ai/kling-video",
       "source": "fala",
-      "lastSyncedAt": "2026-12-18T04:39:29.492Z"
+      "lastSyncedAt": "2026-12-18T12:15:54.860Z"
     },
     {
       "id": "fala/fal-ai/kling-video/v1.5",
@@ -3044,7 +3044,7 @@
       "endpointUrl": "https://fal.run/fal-ai/kling-video/v1.5",
       "schemaUrl": "https://fal.ai/models/fal-ai/kling-video/v1.5",
       "source": "fala",
-      "lastSyncedAt": "2026-12-18T04:39:29.492Z"
+      "lastSyncedAt": "2026-12-18T12:15:54.860Z"
     },
     {
       "id": "fala/fal-ai/veo-3",
@@ -3074,7 +3074,7 @@
       "endpointUrl": "https://fal.run/fal-ai/veo-3",
       "schemaUrl": "https://fal.ai/models/fal-ai/veo-3",
       "source": "fala",
-      "lastSyncedAt": "2026-12-18T04:39:29.492Z"
+      "lastSyncedAt": "2026-12-18T12:15:54.860Z"
     },
     {
       "id": "fala/fal-ai/luma-sorcerer",
@@ -3099,7 +3099,7 @@
       "endpointUrl": "https://fal.run/fal-ai/luma-sorcerer",
       "schemaUrl": "https://fal.ai/models/fal-ai/luma-sorcerer",
       "source": "fala",
-      "lastSyncedAt": "2026-12-18T04:39:29.492Z"
+      "lastSyncedAt": "2026-12-18T12:15:54.860Z"
     },
     {
       "id": "fala/fal-ai/runway-gen3",
@@ -3124,7 +3124,7 @@
       "endpointUrl": "https://fal.run/fal-ai/runway-gen3",
       "schemaUrl": "https://fal.ai/models/fal-ai/runway-gen3",
       "source": "fala",
-      "lastSyncedAt": "2026-12-18T04:39:29.492Z"
+      "lastSyncedAt": "2026-12-18T12:15:54.860Z"
     },
     {
       "id": "fala/fal-ai/stable-video-diffusion",
@@ -3149,7 +3149,7 @@
       "endpointUrl": "https://fal.run/fal-ai/stable-video-diffusion",
       "schemaUrl": "https://fal.ai/models/fal-ai/stable-video-diffusion",
       "source": "fala",
-      "lastSyncedAt": "2026-12-18T04:39:29.492Z"
+      "lastSyncedAt": "2026-12-18T12:15:54.860Z"
     },
     {
       "id": "huggingface/Comfy-Org/Wan-2.2",
@@ -3167,7 +3167,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Comfy-Org/Wan-2.2",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-18T04:39:30.052Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.175Z"
     },
     {
       "id": "huggingface/Lightricks/LTX-2.5",
@@ -3185,7 +3185,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Lightricks/LTX-2.5",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-18T04:39:30.099Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.198Z"
     },
     {
       "id": "huggingface/Lightricks/LTX-Video",
@@ -3203,7 +3203,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Lightricks/LTX-Video",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-18T04:39:30.147Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.218Z"
     },
     {
       "id": "huggingface/QuantStack/Wan2.2-TI2V-5B-GGUF",
@@ -3220,7 +3220,7 @@
       ],
       "schemaUrl": "https://huggingface.co/QuantStack/Wan2.2-TI2V-5B-GGUF",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-18T04:39:30.240Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.266Z"
     },
     {
       "id": "huggingface/unsloth/Wan2.2-TI2V-5B-GGUF",
@@ -3237,7 +3237,7 @@
       ],
       "schemaUrl": "https://huggingface.co/unsloth/Wan2.2-TI2V-5B-GGUF",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-18T04:39:30.284Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.286Z"
     },
     {
       "id": "huggingface/alibaba-pai/Wan2.2-VACE-Fun-A14B",
@@ -3254,7 +3254,7 @@
       ],
       "schemaUrl": "https://huggingface.co/alibaba-pai/Wan2.2-VACE-Fun-A14B",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-18T04:39:30.333Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.305Z"
     },
     {
       "id": "huggingface/Efficient-Large-Model/Open-H3-Regenerate-2K",
@@ -3272,7 +3272,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-18T04:39:30.423Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.343Z"
     },
     {
       "id": "huggingface/numz/SeedVR2_comfyUI",
@@ -3290,7 +3290,7 @@
       ],
       "schemaUrl": "https://huggingface.co/numz/SeedVR2_comfyUI",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-18T04:39:30.471Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.365Z"
     },
     {
       "id": "huggingface/QuantStack/Wan2.2-Animate-14B-GGUF",
@@ -3308,7 +3308,7 @@
       ],
       "schemaUrl": "https://huggingface.co/QuantStack/Wan2.2-Animate-14B-GGUF",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-18T04:39:30.515Z"
+      "lastSyncedAt": "2026-12-18T12:15:55.385Z"
     }
   ],
   "count": 122
