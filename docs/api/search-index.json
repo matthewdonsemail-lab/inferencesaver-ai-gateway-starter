@@ -2048,20 +2048,20 @@
     "tokens": "comfy-org/minimax-h3-image huggingface/comfy-org/minimax-h3-image huggingface image_generation image   "
   },
   {
-    "id": "huggingface/unsloth/Qwen-Image-Edit-2511-GGUF",
-    "name": "unsloth/Qwen-Image-Edit-2511-GGUF",
-    "provider": "huggingface",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "unsloth/qwen-image-edit-2511-gguf huggingface/unsloth/qwen-image-edit-2511-gguf huggingface image_generation image   "
-  },
-  {
     "id": "huggingface/black-forest-labs/flux-3-image-klein-comfy",
     "name": "black-forest-labs/flux-3-image-klein-comfy",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "black-forest-labs/flux-3-image-klein-comfy huggingface/black-forest-labs/flux-3-image-klein-comfy huggingface image_generation image   "
+  },
+  {
+    "id": "huggingface/unsloth/Qwen-Image-Edit-2511-GGUF",
+    "name": "unsloth/Qwen-Image-Edit-2511-GGUF",
+    "provider": "huggingface",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "unsloth/qwen-image-edit-2511-gguf huggingface/unsloth/qwen-image-edit-2511-gguf huggingface image_generation image   "
   },
   {
     "id": "huggingface/unsloth/flux-3-image-klein-GGUF",
@@ -2272,20 +2272,20 @@
     "tokens": "timm/tf_efficientnetv2_s.in21k_ft_in1k huggingface/timm/tf_efficientnetv2_s.in21k_ft_in1k huggingface image_generation image   "
   },
   {
-    "id": "huggingface/google/vit-base-patch16-224",
-    "name": "google/vit-base-patch16-224",
-    "provider": "huggingface",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "google/vit-base-patch16-224 huggingface/google/vit-base-patch16-224 huggingface image_generation image   "
-  },
-  {
     "id": "huggingface/timm/efficientnetv2_rw_s.ra2_in1k",
     "name": "timm/efficientnetv2_rw_s.ra2_in1k",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "timm/efficientnetv2_rw_s.ra2_in1k huggingface/timm/efficientnetv2_rw_s.ra2_in1k huggingface image_generation image   "
+  },
+  {
+    "id": "huggingface/google/vit-base-patch16-224",
+    "name": "google/vit-base-patch16-224",
+    "provider": "huggingface",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "google/vit-base-patch16-224 huggingface/google/vit-base-patch16-224 huggingface image_generation image   "
   },
   {
     "id": "huggingface/laion/clap-htsat-fused",
