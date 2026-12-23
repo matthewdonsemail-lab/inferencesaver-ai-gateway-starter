@@ -1472,14 +1472,6 @@
     "tokens": "robust_video_matting replicate/arielreplicate/robust_video_matting replicate video_generation video   "
   },
   {
-    "id": "replicate/genmoai/mochi-1",
-    "name": "mochi-1",
-    "provider": "replicate",
-    "modality": "video",
-    "capability": "video_generation",
-    "tokens": "mochi-1 replicate/genmoai/mochi-1 replicate video_generation video   "
-  },
-  {
     "id": "replicate/pollinations/real-basicvsr-video-superresolution",
     "name": "real-basicvsr-video-superresolution",
     "provider": "replicate",
