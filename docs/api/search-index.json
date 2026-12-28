@@ -144,6 +144,14 @@
     "tokens": "gemini-omni-1.2-flash replicate/google/gemini-omni-1.2-flash replicate video_generation video 16:9 9:16 360p 720p 1080p 4k "
   },
   {
+    "id": "replicate/alibaba/happywan",
+    "name": "happywan",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "happywan replicate/alibaba/happywan replicate video_generation video 21:9 16:9 4:3 1:1 3:4 9:16 480p 720p 1080p "
+  },
+  {
     "id": "replicate/kwaivgi/kling-v4.5-preview",
     "name": "kling-v4.5-preview",
     "provider": "replicate",
@@ -198,6 +206,14 @@
     "modality": "video",
     "capability": "video_generation",
     "tokens": "tooncrafter replicate/fofr/tooncrafter replicate video_generation video   "
+  },
+  {
+    "id": "replicate/bytedance/seedance-2.6-flash",
+    "name": "seedance-2.6-flash",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "seedance-2.6-flash replicate/bytedance/seedance-2.6-flash replicate video_generation video 16:9 4:3 1:1 3:4 9:16 21:9 720p 1080p mp4 mov"
   },
   {
     "id": "replicate/minimax/hailuo-2.3",
@@ -270,6 +286,14 @@
     "modality": "video",
     "capability": "video_generation",
     "tokens": "wan-2.1-i2v-720p replicate/wavespeedai/wan-2.1-i2v-720p replicate video_generation video 16:9 9:16 off balanced fast "
+  },
+  {
+    "id": "replicate/prunaai/p-video-2-pro",
+    "name": "p-video-2-pro",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "p-video-2-pro replicate/prunaai/p-video-2-pro replicate video_generation video 16:9 9:16 4:3 3:4 3:2 2:3 1:1 480p 768p 1080p 2k 4k "
   },
   {
     "id": "replicate/minimax/hailuo-2.3-fast",
@@ -352,6 +376,14 @@
     "tokens": "p-video-avatar replicate/prunaai/p-video-avatar replicate video_generation video  720p 1080p "
   },
   {
+    "id": "replicate/pixverse/pixverse-v7",
+    "name": "pixverse-v7",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "pixverse-v7 replicate/pixverse/pixverse-v7 replicate video_generation video auto 16:9 4:3 3:2 21:9 1:1 9:16 3:4 2:3 480p 720p 1080p 2k "
+  },
+  {
     "id": "replicate/lightricks/ltx-video-0.9.7-distilled",
     "name": "ltx-video-0.9.7-distilled",
     "provider": "replicate",
@@ -366,6 +398,22 @@
     "modality": "video",
     "capability": "video_generation",
     "tokens": "seedance-2.0-fast replicate/bytedance/seedance-2.0-fast replicate video_generation video 16:9 4:3 1:1 3:4 9:16 21:9 9:21 480p 720p "
+  },
+  {
+    "id": "replicate/lightricks/ltx-2.3-pro",
+    "name": "ltx-2.3-pro",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "ltx-2.3-pro replicate/lightricks/ltx-2.3-pro replicate video_generation video 16:9 9:16 replace_audio replace_video replace_audio_and_video "
+  },
+  {
+    "id": "replicate/bytedance/seedance-2.6",
+    "name": "seedance-2.6",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "seedance-2.6 replicate/bytedance/seedance-2.6 replicate video_generation video 16:9 4:3 1:1 3:4 9:16 21:9 720p 4k mp4 mov"
   },
   {
     "id": "replicate/leonardoai/motion-2.0",
@@ -384,6 +432,14 @@
     "tokens": "pixverse-v6-max replicate/pixverse/pixverse-v6-max replicate video_generation video 16:9 9:16 1:1 360p 540p 720p 1080p "
   },
   {
+    "id": "replicate/black-forest-labs/flux-3",
+    "name": "flux-3",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "flux-3 replicate/black-forest-labs/flux-3 replicate video_generation video auto 21:9 2:1 16:9 4:3 1:1 3:4 9:16 720p 1080p "
+  },
+  {
     "id": "replicate/prunaai/p-video-2-pro-reference",
     "name": "p-video-2-pro-reference",
     "provider": "replicate",
@@ -400,12 +456,28 @@
     "tokens": "video-01-live replicate/minimax/video-01-live replicate video_generation video   "
   },
   {
+    "id": "replicate/bytedance/seedance-2.5",
+    "name": "seedance-2.5",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "seedance-2.5 replicate/bytedance/seedance-2.5 replicate video_generation video 16:9 4:3 1:1 3:4 9:16 21:9 480p 720p 4k mp4 mov"
+  },
+  {
     "id": "replicate/minimax/video-01-director",
     "name": "video-01-director",
     "provider": "replicate",
     "modality": "video",
     "capability": "video_generation",
     "tokens": "video-01-director replicate/minimax/video-01-director replicate video_generation video   "
+  },
+  {
+    "id": "replicate/bytedance/seedance-2.0-mini",
+    "name": "seedance-2.0-mini",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "seedance-2.0-mini replicate/bytedance/seedance-2.0-mini replicate video_generation video 16:9 4:3 1:1 3:4 9:16 21:9 9:21 480p 720p "
   },
   {
     "id": "replicate/minimax/video-01",
@@ -430,6 +502,30 @@
     "modality": "video",
     "capability": "video_generation",
     "tokens": "p-video-2-pro-avatar replicate/prunaai/p-video-2-pro-avatar replicate video_generation video  480p 768p 1080p 2k 4k "
+  },
+  {
+    "id": "replicate/alibaba/happywan-prime",
+    "name": "happywan-prime",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "happywan-prime replicate/alibaba/happywan-prime replicate video_generation video 21:9 16:9 4:3 1:1 3:4 9:16 480p 720p 1080p "
+  },
+  {
+    "id": "replicate/alibaba/wan-3",
+    "name": "wan-3",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "wan-3 replicate/alibaba/wan-3 replicate video_generation video 16:9 9:16 1:1 4:3 3:4 480p 720p 1080p "
+  },
+  {
+    "id": "replicate/lightricks/ltx-2.5-fast",
+    "name": "ltx-2.5-fast",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "ltx-2.5-fast replicate/lightricks/ltx-2.5-fast replicate video_generation video 16:9 9:16 720p 1080p 2k 4k "
   },
   {
     "id": "replicate/kwaivgi/kling-v3-video",
@@ -464,12 +560,44 @@
     "tokens": "kling-v3-omni-video replicate/kwaivgi/kling-v3-omni-video replicate video_generation video 16:9 9:16 1:1 standard pro 4k "
   },
   {
+    "id": "replicate/alibaba/wan-3-prime",
+    "name": "wan-3-prime",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "wan-3-prime replicate/alibaba/wan-3-prime replicate video_generation video 16:9 9:16 1:1 4:3 3:4 480p 720p 1080p "
+  },
+  {
+    "id": "replicate/prunaai/p-video-2",
+    "name": "p-video-2",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "p-video-2 replicate/prunaai/p-video-2 replicate video_generation video 16:9 9:16 4:3 3:4 3:2 2:3 1:1 720p 1080p "
+  },
+  {
     "id": "replicate/vidu/q3-pro",
     "name": "q3-pro",
     "provider": "replicate",
     "modality": "video",
     "capability": "video_generation",
     "tokens": "q3-pro replicate/vidu/q3-pro replicate video_generation video 16:9 9:16 3:4 4:3 1:1 540p 720p 1080p "
+  },
+  {
+    "id": "replicate/pixverse/pixverse-v6",
+    "name": "pixverse-v6",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "pixverse-v6 replicate/pixverse/pixverse-v6 replicate video_generation video 16:9 9:16 1:1 360p 540p 720p 1080p "
+  },
+  {
+    "id": "replicate/minimax/h3",
+    "name": "h3",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "h3 replicate/minimax/h3 replicate video_generation video 21:9 16:9 4:3 1:1 3:4 9:16 768p 2k "
   },
   {
     "id": "replicate/xai/grok-imagine-video",
@@ -480,6 +608,46 @@
     "tokens": "grok-imagine-video replicate/xai/grok-imagine-video replicate video_generation video auto 16:9 4:3 1:1 9:16 3:4 3:2 2:3 720p 480p "
   },
   {
+    "id": "replicate/xai/grok-imagine-video-1.5",
+    "name": "grok-imagine-video-1.5",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "grok-imagine-video-1.5 replicate/xai/grok-imagine-video-1.5 replicate video_generation video auto 16:9 4:3 1:1 9:16 3:4 3:2 2:3 720p 480p "
+  },
+  {
+    "id": "replicate/minimax/h3-lite",
+    "name": "h3-lite",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "h3-lite replicate/minimax/h3-lite replicate video_generation video 21:9 16:9 4:3 1:1 3:4 9:16 480p 768p "
+  },
+  {
+    "id": "replicate/minimax/h3-highspeed",
+    "name": "h3-highspeed",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "h3-highspeed replicate/minimax/h3-highspeed replicate video_generation video 21:9 16:9 4:3 1:1 3:4 9:16  "
+  },
+  {
+    "id": "replicate/google/gemini-omni-1.1",
+    "name": "gemini-omni-1.1",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "gemini-omni-1.1 replicate/google/gemini-omni-1.1 replicate video_generation video 16:9 9:16 360p 720p 1080p 4k "
+  },
+  {
+    "id": "replicate/lightricks/ltx-2.3-fast",
+    "name": "ltx-2.3-fast",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "ltx-2.3-fast replicate/lightricks/ltx-2.3-fast replicate video_generation video 16:9 9:16 1080p 2k 4k "
+  },
+  {
     "id": "replicate/bytedance/seedance-1-lite",
     "name": "seedance-1-lite",
     "provider": "replicate",
@@ -488,12 +656,28 @@
     "tokens": "seedance-1-lite replicate/bytedance/seedance-1-lite replicate video_generation video 16:9 4:3 1:1 3:4 9:16 21:9 9:21 480p 720p 1080p "
   },
   {
+    "id": "replicate/xai/grok-imagine-r2v",
+    "name": "grok-imagine-r2v",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "grok-imagine-r2v replicate/xai/grok-imagine-r2v replicate video_generation video 16:9 4:3 1:1 9:16 3:4 3:2 2:3 480p 720p "
+  },
+  {
     "id": "replicate/bytedance/seedance-1-pro",
     "name": "seedance-1-pro",
     "provider": "replicate",
     "modality": "video",
     "capability": "video_generation",
     "tokens": "seedance-1-pro replicate/bytedance/seedance-1-pro replicate video_generation video 16:9 4:3 1:1 3:4 9:16 21:9 9:21 480p 720p 1080p "
+  },
+  {
+    "id": "replicate/kwaivgi/kling-v3-motion-control",
+    "name": "kling-v3-motion-control",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "motion_control",
+    "tokens": "kling-v3-motion-control replicate/kwaivgi/kling-v3-motion-control replicate motion_control video  std pro "
   },
   {
     "id": "replicate/minimax/hailuo-02",
@@ -672,6 +856,30 @@
     "tokens": "wan-2.2-image replicate/prunaai/wan-2.2-image replicate image_generation image 1:1 16:9 9:16 4:3 3:4 21:9  png jpg webp"
   },
   {
+    "id": "replicate/openai/gpt-image-2.5-flare",
+    "name": "gpt-image-2.5-flare",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "gpt-image-2.5-flare replicate/openai/gpt-image-2.5-flare replicate image_generation image 1:1 3:2 2:3 4:3 3:4 16:9 9:16 auto low medium high xhigh max auto png jpeg webp"
+  },
+  {
+    "id": "replicate/recraft-ai/recraft-v4.1-svg",
+    "name": "recraft-v4.1-svg",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "recraft-v4.1-svg replicate/recraft-ai/recraft-v4.1-svg replicate image_generation image 1:1 4:3 3:4 3:2 2:3 16:9 9:16 1:2 2:1 14:10 10:14 4:5 5:4 6:10  "
+  },
+  {
+    "id": "replicate/recraft-ai/recraft-v4.1-utility",
+    "name": "recraft-v4.1-utility",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "recraft-v4.1-utility replicate/recraft-ai/recraft-v4.1-utility replicate image_generation image 1:1 4:3 3:4 3:2 2:3 16:9 9:16 1:2 2:1 14:10 10:14 4:5 5:4 6:10  "
+  },
+  {
     "id": "replicate/google/nano-banana",
     "name": "nano-banana",
     "provider": "replicate",
@@ -742,6 +950,22 @@
     "modality": "image",
     "capability": "image_generation",
     "tokens": "lucid-origin replicate/leonardoai/lucid-origin replicate image_generation image 1:1 16:9 9:16 3:2 2:3 4:5 5:4 3:4 4:3 2:1 1:2 3:1 1:3  "
+  },
+  {
+    "id": "replicate/xai/grok-imagine-image-2",
+    "name": "grok-imagine-image-2",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "grok-imagine-image-2 replicate/xai/grok-imagine-image-2 replicate image_generation image 1:1 16:9 9:16 4:3 3:4 3:2 2:3 2:1 1:2 20:9 9:20 auto 1k 2k "
+  },
+  {
+    "id": "replicate/recraft-ai/recraft-v4.1-pro-svg",
+    "name": "recraft-v4.1-pro-svg",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "recraft-v4.1-pro-svg replicate/recraft-ai/recraft-v4.1-pro-svg replicate image_generation image 1:1 4:3 3:4 3:2 2:3 16:9 9:16 1:2 2:1 4:5 5:4 6:10 14:10 10:14  "
   },
   {
     "id": "replicate/wan-video/wan-2.7-image-pro",
@@ -832,6 +1056,14 @@
     "tokens": "gpt-image-2.6-flare replicate/openai/gpt-image-2.6-flare replicate image_generation image 1:1 3:2 2:3 4:3 3:4 16:9 9:16 auto low medium high xhigh max auto png jpeg webp gif svg"
   },
   {
+    "id": "replicate/bytedance/seedream-5-pro",
+    "name": "seedream-5-pro",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "seedream-5-pro replicate/bytedance/seedream-5-pro replicate image_generation image 1:1 4:3 3:4 16:9 9:16 3:2 2:3 21:9  png jpeg"
+  },
+  {
     "id": "replicate/recraft-ai/recraft-v4-pro-svg",
     "name": "recraft-v4-pro-svg",
     "provider": "replicate",
@@ -888,12 +1120,68 @@
     "tokens": "flux-3-image replicate/black-forest-labs/flux-3-image replicate image_generation image auto 21:9 2:1 16:9 3:2 7:5 4:3 5:4 1:1 4:5 3:4 5:7 2:3 9:16 1:2 9:21 768sq 1k 1.5k 2k 4k webp jpg png"
   },
   {
+    "id": "replicate/ideogram-ai/ideogram-v4-quality",
+    "name": "ideogram-v4-quality",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "ideogram-v4-quality replicate/ideogram-ai/ideogram-v4-quality replicate image_generation image none 1:1 1:2 2:1 2:3 3:2 4:5 5:4 9:16 16:9 5:8 8:5 3:4 4:3 9:22 22:9 9:23 23:9 3:8 8:3 5:12 12:5 2048x2048 1440x2880 2880x1440 1664x2496 2496x1664 1792x2240 2240x1792 1440x2560 2560x1440 1600x2560 2560x1600 1728x2304 2304x1728 1296x3168 3168x1296 1152x2944 2944x1152 1248x3328 3328x1248 1280x3072 3072x1280 "
+  },
+  {
+    "id": "replicate/sourceful/riverflow-v2.5-fast",
+    "name": "riverflow-v2.5-fast",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "riverflow-v2.5-fast replicate/sourceful/riverflow-v2.5-fast replicate image_generation image auto 21:9 16:9 3:2 4:3 5:4 1:1 4:5 3:4 2:3 9:16 1k 2k 4k webp png jpg"
+  },
+  {
+    "id": "replicate/google/nano-banana-3",
+    "name": "nano-banana-3",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "nano-banana-3 replicate/google/nano-banana-3 replicate image_generation image 1:1 2:3 3:2 3:4 4:3 4:5 5:4 9:16 16:9 21:9 1k 2k 4k 8k jpg png"
+  },
+  {
+    "id": "replicate/recraft-ai/recraft-v4",
+    "name": "recraft-v4",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "recraft-v4 replicate/recraft-ai/recraft-v4 replicate image_generation image 1:1 4:3 3:4 3:2 2:3 16:9 9:16 1:2 2:1 14:10 10:14 4:5 5:4 6:10  "
+  },
+  {
     "id": "replicate/google/nano-banana-2.1",
     "name": "nano-banana-2.1",
     "provider": "replicate",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "nano-banana-2.1 replicate/google/nano-banana-2.1 replicate image_generation image 1:1 1:4 1:8 2:3 3:2 3:4 4:1 4:3 4:5 5:4 8:1 9:16 16:9 21:9 1k 2k 4k jpg png"
+  },
+  {
+    "id": "replicate/openai/gpt-image-2.5-sunburst",
+    "name": "gpt-image-2.5-sunburst",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "gpt-image-2.5-sunburst replicate/openai/gpt-image-2.5-sunburst replicate image_generation image 1:1 3:2 2:3 4:3 3:4 16:9 9:16 auto low medium high xhigh max auto png jpeg webp"
+  },
+  {
+    "id": "replicate/ideogram-ai/ideogram-4-6",
+    "name": "ideogram-4-6",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "ideogram-4-6 replicate/ideogram-ai/ideogram-4-6 replicate image_generation image auto 1:1 1:2 2:1 2:3 3:2 4:5 5:4 9:16 16:9 5:8 8:5 3:4 4:3 20:49 49:20 9:23 23:9 3:8 8:3 5:12 12:5 very_low low medium high "
+  },
+  {
+    "id": "replicate/alibaba/qwen-image-3-pro",
+    "name": "qwen-image-3-pro",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "qwen-image-3-pro replicate/alibaba/qwen-image-3-pro replicate image_generation image 1:1 16:9 9:16 4:3 3:4 3:2 2:3 2:1 1:2  "
   },
   {
     "id": "replicate/ai-forever/kandinsky-2",
@@ -920,6 +1208,14 @@
     "tokens": "flux-2-flex replicate/black-forest-labs/flux-2-flex replicate image_generation image custom 1:1 16:9 3:2 2:3 4:5 5:4 9:16 3:4 4:3 match_input_image 0.5 mp 1 mp 2 mp 4 mp webp jpg png"
   },
   {
+    "id": "replicate/alibaba/qwen-image-3",
+    "name": "qwen-image-3",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "qwen-image-3 replicate/alibaba/qwen-image-3 replicate image_generation image 1:1 16:9 9:16 4:3 3:4 3:2 2:3 2:1 1:2  "
+  },
+  {
     "id": "replicate/ideogram-ai/ideogram-v3-turbo",
     "name": "ideogram-v3-turbo",
     "provider": "replicate",
@@ -934,6 +1230,14 @@
     "modality": "image",
     "capability": "image_generation",
     "tokens": "nano-banana-2 replicate/google/nano-banana-2 replicate image_generation image 1:1 1:4 1:8 2:3 3:2 3:4 4:1 4:3 4:5 5:4 8:1 9:16 16:9 21:9 1k 2k 4k jpg png"
+  },
+  {
+    "id": "replicate/qwen/qwen-image-2",
+    "name": "qwen-image-2",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "qwen-image-2 replicate/qwen/qwen-image-2 replicate image_generation image 1:1 16:9 9:16 4:3 3:4 3:2 2:3 2:1 1:2  "
   },
   {
     "id": "replicate/lucataco/ssd-1b",
@@ -992,6 +1296,14 @@
     "tokens": "proteus-v0.3 replicate/datacte/proteus-v0.3 replicate image_generation image   "
   },
   {
+    "id": "replicate/google/nano-banana-2-lite",
+    "name": "nano-banana-2-lite",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "nano-banana-2-lite replicate/google/nano-banana-2-lite replicate image_generation image 1:1 1:4 1:8 2:3 3:2 3:4 4:1 4:3 4:5 5:4 8:1 9:16 16:9 21:9  jpg png"
+  },
+  {
     "id": "replicate/ai-forever/kandinsky-2.2",
     "name": "kandinsky-2.2",
     "provider": "replicate",
@@ -1008,6 +1320,22 @@
     "tokens": "sdxl-emoji replicate/fofr/sdxl-emoji replicate image_generation image   "
   },
   {
+    "id": "replicate/prunaai/p-image-2",
+    "name": "p-image-2",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "p-image-2 replicate/prunaai/p-image-2 replicate image_generation image 1:1 16:9 9:16 4:3 3:4 3:2 2:3 custom quality speed cost max png jpg webp svg"
+  },
+  {
+    "id": "replicate/prunaai/p-image-ideogram",
+    "name": "p-image-ideogram",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "p-image-ideogram replicate/prunaai/p-image-ideogram replicate image_generation image 1:1 16:9 9:16 4:3 3:4 3:2 2:3 custom  png jpg webp"
+  },
+  {
     "id": "replicate/bytedance/sdxl-lightning-4step",
     "name": "sdxl-lightning-4step",
     "provider": "replicate",
@@ -1016,12 +1344,36 @@
     "tokens": "sdxl-lightning-4step replicate/bytedance/sdxl-lightning-4step replicate image_generation image   "
   },
   {
+    "id": "replicate/ideogram-ai/ideogram-v4-balanced",
+    "name": "ideogram-v4-balanced",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "ideogram-v4-balanced replicate/ideogram-ai/ideogram-v4-balanced replicate image_generation image none 1:1 1:2 2:1 2:3 3:2 4:5 5:4 9:16 16:9 5:8 8:5 3:4 4:3 9:22 22:9 9:23 23:9 3:8 8:3 5:12 12:5 2048x2048 1440x2880 2880x1440 1664x2496 2496x1664 1792x2240 2240x1792 1440x2560 2560x1440 1600x2560 2560x1600 1728x2304 2304x1728 1296x3168 3168x1296 1152x2944 2944x1152 1248x3328 3328x1248 1280x3072 3072x1280 "
+  },
+  {
+    "id": "replicate/sourceful/riverflow-v2.5-pro",
+    "name": "riverflow-v2.5-pro",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "riverflow-v2.5-pro replicate/sourceful/riverflow-v2.5-pro replicate image_generation image auto 21:9 16:9 3:2 4:3 5:4 1:1 4:5 3:4 2:3 9:16 1k 2k 4k webp png jpg"
+  },
+  {
     "id": "replicate/ideogram-ai/ideogram-v2",
     "name": "ideogram-v2",
     "provider": "replicate",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "ideogram-v2 replicate/ideogram-ai/ideogram-v2 replicate image_generation image 1:1 16:9 9:16 4:3 3:4 3:2 2:3 16:10 10:16 3:1 1:3 512x1536 576x1408 576x1472 576x1536 640x1344 640x1408 640x1472 640x1536 704x1152 704x1216 704x1280 704x1344 704x1408 704x1472 736x1312 768x1088 768x1216 768x1280 768x1344 832x960 832x1024 832x1088 832x1152 832x1216 832x1248 864x1152 896x960 896x1024 896x1088 896x1120 896x1152 960x832 960x896 960x1024 960x1088 1024x832 1024x896 1024x960 1024x1024 1088x768 1088x832 1088x896 1088x960 1120x896 1152x704 1152x832 1152x864 1152x896 1216x704 1216x768 1216x832 1248x832 1280x704 1280x768 1280x800 1312x736 1344x640 1344x704 1344x768 1408x576 1408x640 1408x704 1472x576 1472x640 1472x704 1536x512 1536x576 1536x640 "
+  },
+  {
+    "id": "replicate/qwen/qwen-image-2-pro",
+    "name": "qwen-image-2-pro",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "qwen-image-2-pro replicate/qwen/qwen-image-2-pro replicate image_generation image 1:1 16:9 9:16 4:3 3:4 3:2 2:3 2:1 1:2  "
   },
   {
     "id": "replicate/sdxl-based/realvisxl-v3-multi-controlnet-lora",
@@ -1040,6 +1392,14 @@
     "tokens": "flux-pro replicate/black-forest-labs/flux-pro replicate image_generation image custom 1:1 16:9 3:2 2:3 4:5 5:4 9:16 3:4 4:3  webp jpg png"
   },
   {
+    "id": "replicate/krea/krea-2-large",
+    "name": "krea-2-large",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "krea-2-large replicate/krea/krea-2-large replicate image_generation image 1:1 4:3 3:2 16:9 4:5 2:3 9:16  "
+  },
+  {
     "id": "replicate/tstramer/material-diffusion",
     "name": "material-diffusion",
     "provider": "replicate",
@@ -1056,12 +1416,36 @@
     "tokens": "sdxl-controlnet-lora replicate/fermatresearch/sdxl-controlnet-lora replicate image_generation image   "
   },
   {
+    "id": "replicate/krea/krea-2-medium",
+    "name": "krea-2-medium",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "krea-2-medium replicate/krea/krea-2-medium replicate image_generation image 1:1 4:3 3:2 16:9 4:5 2:3 9:16  "
+  },
+  {
     "id": "replicate/lucataco/realistic-vision-v5.1",
     "name": "realistic-vision-v5.1",
     "provider": "replicate",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "realistic-vision-v5.1 replicate/lucataco/realistic-vision-v5.1 replicate image_generation image   "
+  },
+  {
+    "id": "replicate/recraft-ai/recraft-v4.1",
+    "name": "recraft-v4.1",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "recraft-v4.1 replicate/recraft-ai/recraft-v4.1 replicate image_generation image 1:1 4:3 3:4 3:2 2:3 16:9 9:16 1:2 2:1 14:10 10:14 4:5 5:4 6:10  "
+  },
+  {
+    "id": "replicate/recraft-ai/recraft-v4.1-pro",
+    "name": "recraft-v4.1-pro",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "recraft-v4.1-pro replicate/recraft-ai/recraft-v4.1-pro replicate image_generation image 1:1 4:3 3:4 3:2 2:3 16:9 9:16 1:2 2:1 4:5 5:4 6:10 14:10 10:14  "
   },
   {
     "id": "replicate/stability-ai/sdxl",
@@ -1280,14 +1664,6 @@
     "tokens": "not-real replicate/fofr/not-real replicate video_generation video   "
   },
   {
-    "id": "replicate/alibaba/wan-3",
-    "name": "wan-3",
-    "provider": "replicate",
-    "modality": "video",
-    "capability": "video_generation",
-    "tokens": "wan-3 replicate/alibaba/wan-3 replicate video_generation video 16:9 9:16 1:1 4:3 3:4 480p 720p 1080p "
-  },
-  {
     "id": "replicate/wan-video/wan-2.5-t2v-fast",
     "name": "wan-2.5-t2v-fast",
     "provider": "replicate",
@@ -1302,14 +1678,6 @@
     "modality": "video",
     "capability": "video_generation",
     "tokens": "kling-v2.6 replicate/kwaivgi/kling-v2.6 replicate video_generation video 16:9 9:16 1:1  "
-  },
-  {
-    "id": "replicate/pixverse/pixverse-v6",
-    "name": "pixverse-v6",
-    "provider": "replicate",
-    "modality": "video",
-    "capability": "video_generation",
-    "tokens": "pixverse-v6 replicate/pixverse/pixverse-v6 replicate video_generation video 16:9 9:16 1:1 360p 540p 720p 1080p "
   },
   {
     "id": "replicate/pixverse/pixverse-v5",
@@ -1328,14 +1696,6 @@
     "tokens": "wan-2.5-t2v replicate/wan-video/wan-2.5-t2v replicate video_generation video   "
   },
   {
-    "id": "replicate/xai/grok-imagine-video-1.5",
-    "name": "grok-imagine-video-1.5",
-    "provider": "replicate",
-    "modality": "video",
-    "capability": "video_generation",
-    "tokens": "grok-imagine-video-1.5 replicate/xai/grok-imagine-video-1.5 replicate video_generation video auto 16:9 4:3 1:1 9:16 3:4 3:2 2:3 720p 480p "
-  },
-  {
     "id": "replicate/kwaivgi/kling-o1",
     "name": "kling-o1",
     "provider": "replicate",
@@ -1350,6 +1710,14 @@
     "modality": "video",
     "capability": "video_generation",
     "tokens": "dreamactor-m2.0 replicate/bytedance/dreamactor-m2.0 replicate video_generation video   "
+  },
+  {
+    "id": "replicate/wan-video/wan-2.7-t2v",
+    "name": "wan-2.7-t2v",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "wan-2.7-t2v replicate/wan-video/wan-2.7-t2v replicate video_generation video 16:9 9:16 1:1 4:3 3:4 720p 1080p "
   },
   {
     "id": "replicate/lucataco/hotshot-xl",
@@ -1392,28 +1760,12 @@
     "tokens": "zeroscope-v2-xl replicate/anotherjesse/zeroscope-v2-xl replicate video_generation video   "
   },
   {
-    "id": "replicate/minimax/h3-highspeed",
-    "name": "h3-highspeed",
-    "provider": "replicate",
-    "modality": "video",
-    "capability": "video_generation",
-    "tokens": "h3-highspeed replicate/minimax/h3-highspeed replicate video_generation video 21:9 16:9 4:3 1:1 3:4 9:16  "
-  },
-  {
     "id": "replicate/ali-vilab/i2vgen-xl",
     "name": "i2vgen-xl",
     "provider": "replicate",
     "modality": "video",
     "capability": "video_generation",
     "tokens": "i2vgen-xl replicate/ali-vilab/i2vgen-xl replicate video_generation video   "
-  },
-  {
-    "id": "replicate/minimax/h3-lite",
-    "name": "h3-lite",
-    "provider": "replicate",
-    "modality": "video",
-    "capability": "video_generation",
-    "tokens": "h3-lite replicate/minimax/h3-lite replicate video_generation video 21:9 16:9 4:3 1:1 3:4 9:16 480p 768p "
   },
   {
     "id": "replicate/zsxkib/animatediff-prompt-travel",
@@ -1718,6 +2070,14 @@
     "modality": "audio",
     "capability": "audio_generation",
     "tokens": "turbo-v2.5 replicate/elevenlabs/turbo-v2.5 replicate audio_generation audio   "
+  },
+  {
+    "id": "replicate/xai/grok-text-to-speech",
+    "name": "grok-text-to-speech",
+    "provider": "replicate",
+    "modality": "audio",
+    "capability": "audio_generation",
+    "tokens": "grok-text-to-speech replicate/xai/grok-text-to-speech replicate audio_generation audio   mp3 wav pcm mulaw alaw"
   },
   {
     "id": "replicate/elevenlabs/flash-v2.5",
@@ -2048,20 +2408,20 @@
     "tokens": "black-forest-labs/flux-3-image-klein-comfy huggingface/black-forest-labs/flux-3-image-klein-comfy huggingface image_generation image   "
   },
   {
-    "id": "huggingface/unsloth/Qwen-Image-Edit-2511-GGUF",
-    "name": "unsloth/Qwen-Image-Edit-2511-GGUF",
-    "provider": "huggingface",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "unsloth/qwen-image-edit-2511-gguf huggingface/unsloth/qwen-image-edit-2511-gguf huggingface image_generation image   "
-  },
-  {
     "id": "huggingface/unsloth/flux-3-image-klein-GGUF",
     "name": "unsloth/flux-3-image-klein-GGUF",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "unsloth/flux-3-image-klein-gguf huggingface/unsloth/flux-3-image-klein-gguf huggingface image_generation image   "
+  },
+  {
+    "id": "huggingface/unsloth/Qwen-Image-Edit-2511-GGUF",
+    "name": "unsloth/Qwen-Image-Edit-2511-GGUF",
+    "provider": "huggingface",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "unsloth/qwen-image-edit-2511-gguf huggingface/unsloth/qwen-image-edit-2511-gguf huggingface image_generation image   "
   },
   {
     "id": "huggingface/Comfy-Org/Wan-2.2",
@@ -2080,12 +2440,12 @@
     "tokens": "lightricks/ltx-video huggingface/lightricks/ltx-video huggingface video_generation video   "
   },
   {
-    "id": "huggingface/Lightricks/LTX-2.5",
-    "name": "Lightricks/LTX-2.5",
+    "id": "huggingface/sfumato-ai/MiniMax-H3-INT4",
+    "name": "sfumato-ai/MiniMax-H3-INT4",
     "provider": "huggingface",
     "modality": "video",
     "capability": "video_generation",
-    "tokens": "lightricks/ltx-2.5 huggingface/lightricks/ltx-2.5 huggingface video_generation video   "
+    "tokens": "sfumato-ai/minimax-h3-int4 huggingface/sfumato-ai/minimax-h3-int4 huggingface video_generation video   "
   },
   {
     "id": "huggingface/QuantStack/Wan2.2-TI2V-5B-GGUF",

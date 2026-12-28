@@ -1,6 +1,6 @@
 {
   "version": "0.1.0",
-  "generatedAt": "2026-12-28T05:28:53.569Z",
+  "generatedAt": "2026-12-28T15:55:35.280Z",
   "capabilities": [
     {
       "id": "inferencesaver/agnes-image-2.1-flash",
@@ -465,7 +465,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-v2a/predictions",
       "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-v2a",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.281Z"
     },
     {
       "id": "replicate/ideogram-ai/ideogram-v2a-turbo",
@@ -849,7 +849,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-v2a-turbo/predictions",
       "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-v2a-turbo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.281Z"
     },
     {
       "id": "replicate/minimax/image-01",
@@ -878,7 +878,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/minimax/image-01/predictions",
       "schemaUrl": "https://replicate.com/minimax/image-01",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.281Z"
     },
     {
       "id": "replicate/bytedance/seedream-3",
@@ -908,7 +908,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedream-3/predictions",
       "schemaUrl": "https://replicate.com/bytedance/seedream-3",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/kwaivgi/kling-v4-image",
@@ -943,7 +943,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/kwaivgi/kling-v4-image/predictions",
       "schemaUrl": "https://replicate.com/kwaivgi/kling-v4-image",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/prunaai/hidream-l1-full",
@@ -979,7 +979,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/hidream-l1-full/predictions",
       "schemaUrl": "https://replicate.com/prunaai/hidream-l1-full",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/nvidia/sana-sprint-1.6b",
@@ -1004,7 +1004,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/nvidia/sana-sprint-1.6b/predictions",
       "schemaUrl": "https://replicate.com/nvidia/sana-sprint-1.6b",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/prunaai/hidream-l1-dev",
@@ -1040,7 +1040,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/hidream-l1-dev/predictions",
       "schemaUrl": "https://replicate.com/prunaai/hidream-l1-dev",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/prunaai/hidream-l1-fast",
@@ -1076,7 +1076,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/hidream-l1-fast/predictions",
       "schemaUrl": "https://replicate.com/prunaai/hidream-l1-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/prunaai/flux-fast",
@@ -1125,7 +1125,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/flux-fast/predictions",
       "schemaUrl": "https://replicate.com/prunaai/flux-fast",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/prunaai/sdxl-lightning",
@@ -1149,7 +1149,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/sdxl-lightning/predictions",
       "schemaUrl": "https://replicate.com/prunaai/sdxl-lightning",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.926Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/ideogram-ai/ideogram-v3-quality",
@@ -1540,7 +1540,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-v3-quality/predictions",
       "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-v3-quality",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/ideogram-ai/ideogram-v3-balanced",
@@ -1931,7 +1931,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-v3-balanced/predictions",
       "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-v3-balanced",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-3.1-image",
@@ -1994,7 +1994,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-3.1-image/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-3.1-image",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-dev-lora",
@@ -2031,7 +2031,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-dev-lora/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-dev-lora",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/bria/image-3.2",
@@ -2062,7 +2062,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bria/image-3.2/predictions",
       "schemaUrl": "https://replicate.com/bria/image-3.2",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-kontext-pro",
@@ -2100,7 +2100,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-kontext-pro/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-kontext-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-kontext-max",
@@ -2138,7 +2138,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-kontext-max/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-kontext-max",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/prunaai/wan-2.2-image",
@@ -2170,7 +2170,277 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/wan-2.2-image/predictions",
       "schemaUrl": "https://replicate.com/prunaai/wan-2.2-image",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
+    },
+    {
+      "id": "replicate/openai/gpt-image-2.5-flare",
+      "name": "gpt-image-2.5-flare",
+      "provider": "replicate",
+      "modelId": "openai/gpt-image-2.5-flare",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "qualityOptions": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "auto"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "3:2",
+        "2:3",
+        "4:3",
+        "3:4",
+        "16:9",
+        "9:16",
+        "auto"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "width": 1536,
+          "height": 1152
+        },
+        {
+          "width": 1152,
+          "height": 1536
+        },
+        {
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "width": 1152,
+          "height": 2048
+        },
+        {
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "width": 2160,
+          "height": 3840
+        }
+      ],
+      "outputFormats": [
+        "png",
+        "jpeg",
+        "webp"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/openai/gpt-image-2.5-flare/predictions",
+      "schemaUrl": "https://replicate.com/openai/gpt-image-2.5-flare",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
+    },
+    {
+      "id": "replicate/recraft-ai/recraft-v4.1-svg",
+      "name": "recraft-v4.1-svg",
+      "provider": "replicate",
+      "modelId": "recraft-ai/recraft-v4.1-svg",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "16:9",
+        "9:16",
+        "1:2",
+        "2:1",
+        "14:10",
+        "10:14",
+        "4:5",
+        "5:4",
+        "6:10"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "width": 1536,
+          "height": 768
+        },
+        {
+          "width": 768,
+          "height": 1536
+        },
+        {
+          "width": 1280,
+          "height": 832
+        },
+        {
+          "width": 832,
+          "height": 1280
+        },
+        {
+          "width": 1216,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1216
+        },
+        {
+          "width": 1152,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1152
+        },
+        {
+          "width": 832,
+          "height": 1344
+        },
+        {
+          "width": 1280,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1280
+        },
+        {
+          "width": 1344,
+          "height": 768
+        },
+        {
+          "width": 768,
+          "height": 1344
+        }
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4.1-svg/predictions",
+      "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4.1-svg",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
+    },
+    {
+      "id": "replicate/recraft-ai/recraft-v4.1-utility",
+      "name": "recraft-v4.1-utility",
+      "provider": "replicate",
+      "modelId": "recraft-ai/recraft-v4.1-utility",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "16:9",
+        "9:16",
+        "1:2",
+        "2:1",
+        "14:10",
+        "10:14",
+        "4:5",
+        "5:4",
+        "6:10"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "width": 1536,
+          "height": 768
+        },
+        {
+          "width": 768,
+          "height": 1536
+        },
+        {
+          "width": 1280,
+          "height": 832
+        },
+        {
+          "width": 832,
+          "height": 1280
+        },
+        {
+          "width": 1216,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1216
+        },
+        {
+          "width": 1152,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1152
+        },
+        {
+          "width": 832,
+          "height": 1344
+        },
+        {
+          "width": 1280,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1280
+        },
+        {
+          "width": 1344,
+          "height": 768
+        },
+        {
+          "width": 768,
+          "height": 1344
+        }
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4.1-utility/predictions",
+      "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4.1-utility",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/google/nano-banana",
@@ -2205,7 +2475,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/google/nano-banana/predictions",
       "schemaUrl": "https://replicate.com/google/nano-banana",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/wan-video/wan-2.7-image",
@@ -2224,7 +2494,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.7-image/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.7-image",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-2-klein-4b",
@@ -2261,7 +2531,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-2-klein-4b/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-2-klein-4b",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/bria/fibo",
@@ -2292,7 +2562,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bria/fibo/predictions",
       "schemaUrl": "https://replicate.com/bria/fibo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/tencent/hunyuan-image-3",
@@ -2329,7 +2599,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/tencent/hunyuan-image-3/predictions",
       "schemaUrl": "https://replicate.com/tencent/hunyuan-image-3",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.282Z"
     },
     {
       "id": "replicate/krea/krea-3",
@@ -2369,7 +2639,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/krea/krea-3/predictions",
       "schemaUrl": "https://replicate.com/krea/krea-3",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/bytedance/seedream-4",
@@ -2391,7 +2661,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedream-4/predictions",
       "schemaUrl": "https://replicate.com/bytedance/seedream-4",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/prunaai/z-image-turbo",
@@ -2415,7 +2685,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/z-image-turbo/predictions",
       "schemaUrl": "https://replicate.com/prunaai/z-image-turbo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/leonardoai/lucid-origin",
@@ -2449,7 +2719,137 @@
       "endpointUrl": "https://api.replicate.com/v1/models/leonardoai/lucid-origin/predictions",
       "schemaUrl": "https://replicate.com/leonardoai/lucid-origin",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
+    },
+    {
+      "id": "replicate/xai/grok-imagine-image-2",
+      "name": "grok-imagine-image-2",
+      "provider": "replicate",
+      "modelId": "xai/grok-imagine-image-2",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "qualityOptions": [
+        "1k",
+        "2k"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "2:1",
+        "1:2",
+        "20:9",
+        "9:20",
+        "auto"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/xai/grok-imagine-image-2/predictions",
+      "schemaUrl": "https://replicate.com/xai/grok-imagine-image-2",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
+    },
+    {
+      "id": "replicate/recraft-ai/recraft-v4.1-pro-svg",
+      "name": "recraft-v4.1-pro-svg",
+      "provider": "replicate",
+      "modelId": "recraft-ai/recraft-v4.1-pro-svg",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "16:9",
+        "9:16",
+        "1:2",
+        "2:1",
+        "4:5",
+        "5:4",
+        "6:10",
+        "14:10",
+        "10:14"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "width": 3072,
+          "height": 1536
+        },
+        {
+          "width": 1536,
+          "height": 3072
+        },
+        {
+          "width": 2560,
+          "height": 1664
+        },
+        {
+          "width": 1664,
+          "height": 2560
+        },
+        {
+          "width": 2432,
+          "height": 1792
+        },
+        {
+          "width": 1792,
+          "height": 2432
+        },
+        {
+          "width": 2304,
+          "height": 1792
+        },
+        {
+          "width": 1792,
+          "height": 2304
+        },
+        {
+          "width": 1664,
+          "height": 2688
+        },
+        {
+          "width": 2560,
+          "height": 1792
+        },
+        {
+          "width": 1792,
+          "height": 2560
+        },
+        {
+          "width": 2688,
+          "height": 1536
+        },
+        {
+          "width": 1536,
+          "height": 2688
+        }
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4.1-pro-svg/predictions",
+      "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4.1-pro-svg",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/wan-video/wan-2.7-image-pro",
@@ -2468,7 +2868,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/wan-video/wan-2.7-image-pro/predictions",
       "schemaUrl": "https://replicate.com/wan-video/wan-2.7-image-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/recraft-ai/recraft-v4-pro",
@@ -2561,7 +2961,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4-pro/predictions",
       "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/xai/grok-imagine-image",
@@ -2594,7 +2994,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/xai/grok-imagine-image/predictions",
       "schemaUrl": "https://replicate.com/xai/grok-imagine-image",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/bytedance/seedream-5-lite",
@@ -2620,7 +3020,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedream-5-lite/predictions",
       "schemaUrl": "https://replicate.com/bytedance/seedream-5-lite",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/openai/gpt-image-2",
@@ -2702,7 +3102,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/openai/gpt-image-2/predictions",
       "schemaUrl": "https://replicate.com/openai/gpt-image-2",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/recraft-ai/recraft-v4-svg",
@@ -2795,7 +3195,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4-svg/predictions",
       "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4-svg",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/sourceful/riverflow-2.0-pro",
@@ -2836,7 +3236,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/sourceful/riverflow-2.0-pro/predictions",
       "schemaUrl": "https://replicate.com/sourceful/riverflow-2.0-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.927Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/bytedance/seedream-4.5",
@@ -2858,7 +3258,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedream-4.5/predictions",
       "schemaUrl": "https://replicate.com/bytedance/seedream-4.5",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/recraft-ai/recraft-v4-styles-pro-svg",
@@ -2951,7 +3351,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4-styles-pro-svg/predictions",
       "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4-styles-pro-svg",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/ideogram-ai/ideogram-4-5",
@@ -3015,7 +3415,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-4-5/predictions",
       "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-4-5",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/openai/gpt-image-2.6-flare",
@@ -3109,7 +3509,40 @@
       "endpointUrl": "https://api.replicate.com/v1/models/openai/gpt-image-2.6-flare/predictions",
       "schemaUrl": "https://replicate.com/openai/gpt-image-2.6-flare",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
+    },
+    {
+      "id": "replicate/bytedance/seedream-5-pro",
+      "name": "seedream-5-pro",
+      "provider": "replicate",
+      "modelId": "bytedance/seedream-5-pro",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "4:3",
+        "3:4",
+        "16:9",
+        "9:16",
+        "3:2",
+        "2:3",
+        "21:9"
+      ],
+      "outputFormats": [
+        "png",
+        "jpeg"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/bytedance/seedream-5-pro/predictions",
+      "schemaUrl": "https://replicate.com/bytedance/seedream-5-pro",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/recraft-ai/recraft-v4-pro-svg",
@@ -3202,7 +3635,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4-pro-svg/predictions",
       "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4-pro-svg",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/google/nano-banana-pro",
@@ -3242,7 +3675,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/google/nano-banana-pro/predictions",
       "schemaUrl": "https://replicate.com/google/nano-banana-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/openai/gpt-image-2.6-sunburst",
@@ -3336,7 +3769,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/openai/gpt-image-2.6-sunburst/predictions",
       "schemaUrl": "https://replicate.com/openai/gpt-image-2.6-sunburst",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/prunaai/p-image-lora",
@@ -3365,7 +3798,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/p-image-lora/predictions",
       "schemaUrl": "https://replicate.com/prunaai/p-image-lora",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/quiverai/arrow-1.1-max",
@@ -3384,7 +3817,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/quiverai/arrow-1.1-max/predictions",
       "schemaUrl": "https://replicate.com/quiverai/arrow-1.1-max",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/quiverai/arrow-1.1",
@@ -3403,7 +3836,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/quiverai/arrow-1.1/predictions",
       "schemaUrl": "https://replicate.com/quiverai/arrow-1.1",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-3-image",
@@ -3452,7 +3885,335 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-3-image/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-3-image",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
+    },
+    {
+      "id": "replicate/ideogram-ai/ideogram-v4-quality",
+      "name": "ideogram-v4-quality",
+      "provider": "replicate",
+      "modelId": "ideogram-ai/ideogram-v4-quality",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "none",
+        "1:1",
+        "1:2",
+        "2:1",
+        "2:3",
+        "3:2",
+        "4:5",
+        "5:4",
+        "9:16",
+        "16:9",
+        "5:8",
+        "8:5",
+        "3:4",
+        "4:3",
+        "9:22",
+        "22:9",
+        "9:23",
+        "23:9",
+        "3:8",
+        "8:3",
+        "5:12",
+        "12:5"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "width": 1440,
+          "height": 2880
+        },
+        {
+          "width": 2880,
+          "height": 1440
+        },
+        {
+          "width": 1664,
+          "height": 2496
+        },
+        {
+          "width": 2496,
+          "height": 1664
+        },
+        {
+          "width": 1792,
+          "height": 2240
+        },
+        {
+          "width": 2240,
+          "height": 1792
+        },
+        {
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "width": 1600,
+          "height": 2560
+        },
+        {
+          "width": 2560,
+          "height": 1600
+        },
+        {
+          "width": 1728,
+          "height": 2304
+        },
+        {
+          "width": 2304,
+          "height": 1728
+        },
+        {
+          "width": 1296,
+          "height": 3168
+        },
+        {
+          "width": 3168,
+          "height": 1296
+        },
+        {
+          "width": 1152,
+          "height": 2944
+        },
+        {
+          "width": 2944,
+          "height": 1152
+        },
+        {
+          "width": 1248,
+          "height": 3328
+        },
+        {
+          "width": 3328,
+          "height": 1248
+        },
+        {
+          "width": 1280,
+          "height": 3072
+        },
+        {
+          "width": 3072,
+          "height": 1280
+        }
+      ],
+      "qualityOptions": [
+        "2048x2048",
+        "1440x2880",
+        "2880x1440",
+        "1664x2496",
+        "2496x1664",
+        "1792x2240",
+        "2240x1792",
+        "1440x2560",
+        "2560x1440",
+        "1600x2560",
+        "2560x1600",
+        "1728x2304",
+        "2304x1728",
+        "1296x3168",
+        "3168x1296",
+        "1152x2944",
+        "2944x1152",
+        "1248x3328",
+        "3328x1248",
+        "1280x3072",
+        "3072x1280"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-v4-quality/predictions",
+      "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-v4-quality",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
+    },
+    {
+      "id": "replicate/sourceful/riverflow-v2.5-fast",
+      "name": "riverflow-v2.5-fast",
+      "provider": "replicate",
+      "modelId": "sourceful/riverflow-v2.5-fast",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "qualityOptions": [
+        "1K",
+        "2K",
+        "4K"
+      ],
+      "aspectRatios": [
+        "auto",
+        "21:9",
+        "16:9",
+        "3:2",
+        "4:3",
+        "5:4",
+        "1:1",
+        "4:5",
+        "3:4",
+        "2:3",
+        "9:16"
+      ],
+      "outputFormats": [
+        "webp",
+        "png",
+        "jpg"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/sourceful/riverflow-v2.5-fast/predictions",
+      "schemaUrl": "https://replicate.com/sourceful/riverflow-v2.5-fast",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
+    },
+    {
+      "id": "replicate/google/nano-banana-3",
+      "name": "nano-banana-3",
+      "provider": "replicate",
+      "modelId": "google/nano-banana-3",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "qualityOptions": [
+        "1K",
+        "2K",
+        "4K",
+        "8K"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "2:3",
+        "3:2",
+        "3:4",
+        "4:3",
+        "4:5",
+        "5:4",
+        "9:16",
+        "16:9",
+        "21:9"
+      ],
+      "outputFormats": [
+        "jpg",
+        "png"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/google/nano-banana-3/predictions",
+      "schemaUrl": "https://replicate.com/google/nano-banana-3",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
+    },
+    {
+      "id": "replicate/recraft-ai/recraft-v4",
+      "name": "recraft-v4",
+      "provider": "replicate",
+      "modelId": "recraft-ai/recraft-v4",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "16:9",
+        "9:16",
+        "1:2",
+        "2:1",
+        "14:10",
+        "10:14",
+        "4:5",
+        "5:4",
+        "6:10"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "width": 1536,
+          "height": 768
+        },
+        {
+          "width": 768,
+          "height": 1536
+        },
+        {
+          "width": 1280,
+          "height": 832
+        },
+        {
+          "width": 832,
+          "height": 1280
+        },
+        {
+          "width": 1216,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1216
+        },
+        {
+          "width": 1152,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1152
+        },
+        {
+          "width": 832,
+          "height": 1344
+        },
+        {
+          "width": 1280,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1280
+        },
+        {
+          "width": 1344,
+          "height": 768
+        },
+        {
+          "width": 768,
+          "height": 1344
+        }
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4/predictions",
+      "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
     },
     {
       "id": "replicate/google/nano-banana-2.1",
@@ -3496,7 +4257,344 @@
       "endpointUrl": "https://api.replicate.com/v1/models/google/nano-banana-2.1/predictions",
       "schemaUrl": "https://replicate.com/google/nano-banana-2.1",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
+    },
+    {
+      "id": "replicate/openai/gpt-image-2.5-sunburst",
+      "name": "gpt-image-2.5-sunburst",
+      "provider": "replicate",
+      "modelId": "openai/gpt-image-2.5-sunburst",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "qualityOptions": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "auto"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "3:2",
+        "2:3",
+        "4:3",
+        "3:4",
+        "16:9",
+        "9:16",
+        "auto"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "width": 1536,
+          "height": 1152
+        },
+        {
+          "width": 1152,
+          "height": 1536
+        },
+        {
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "width": 1152,
+          "height": 2048
+        },
+        {
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "width": 2160,
+          "height": 3840
+        }
+      ],
+      "outputFormats": [
+        "png",
+        "jpeg",
+        "webp"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/openai/gpt-image-2.5-sunburst/predictions",
+      "schemaUrl": "https://replicate.com/openai/gpt-image-2.5-sunburst",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.283Z"
+    },
+    {
+      "id": "replicate/ideogram-ai/ideogram-4-6",
+      "name": "ideogram-4-6",
+      "provider": "replicate",
+      "modelId": "ideogram-ai/ideogram-4-6",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "auto",
+        "1:1",
+        "1:2",
+        "2:1",
+        "2:3",
+        "3:2",
+        "4:5",
+        "5:4",
+        "9:16",
+        "16:9",
+        "5:8",
+        "8:5",
+        "3:4",
+        "4:3",
+        "20:49",
+        "49:20",
+        "9:23",
+        "23:9",
+        "3:8",
+        "8:3",
+        "5:12",
+        "12:5"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "width": 1440,
+          "height": 2880
+        },
+        {
+          "width": 2880,
+          "height": 1440
+        },
+        {
+          "width": 1664,
+          "height": 2496
+        },
+        {
+          "width": 2496,
+          "height": 1664
+        },
+        {
+          "width": 1792,
+          "height": 2240
+        },
+        {
+          "width": 2240,
+          "height": 1792
+        },
+        {
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "width": 1600,
+          "height": 2560
+        },
+        {
+          "width": 2560,
+          "height": 1600
+        },
+        {
+          "width": 1728,
+          "height": 2304
+        },
+        {
+          "width": 2304,
+          "height": 1728
+        },
+        {
+          "width": 1280,
+          "height": 3136
+        },
+        {
+          "width": 3136,
+          "height": 1280
+        },
+        {
+          "width": 1152,
+          "height": 2944
+        },
+        {
+          "width": 2944,
+          "height": 1152
+        },
+        {
+          "width": 1248,
+          "height": 3328
+        },
+        {
+          "width": 3328,
+          "height": 1248
+        },
+        {
+          "width": 1280,
+          "height": 3072
+        },
+        {
+          "width": 3072,
+          "height": 1280
+        },
+        {
+          "width": 4096,
+          "height": 4096
+        },
+        {
+          "width": 2880,
+          "height": 5760
+        },
+        {
+          "width": 5760,
+          "height": 2880
+        },
+        {
+          "width": 3328,
+          "height": 4992
+        },
+        {
+          "width": 4992,
+          "height": 3328
+        },
+        {
+          "width": 3584,
+          "height": 4480
+        },
+        {
+          "width": 4480,
+          "height": 3584
+        },
+        {
+          "width": 2880,
+          "height": 5120
+        },
+        {
+          "width": 5120,
+          "height": 2880
+        },
+        {
+          "width": 3200,
+          "height": 5120
+        },
+        {
+          "width": 5120,
+          "height": 3200
+        },
+        {
+          "width": 3456,
+          "height": 4608
+        },
+        {
+          "width": 4608,
+          "height": 3456
+        },
+        {
+          "width": 2560,
+          "height": 6272
+        },
+        {
+          "width": 6272,
+          "height": 2560
+        },
+        {
+          "width": 2304,
+          "height": 5888
+        },
+        {
+          "width": 5888,
+          "height": 2304
+        },
+        {
+          "width": 2496,
+          "height": 6656
+        },
+        {
+          "width": 6656,
+          "height": 2496
+        },
+        {
+          "width": 2560,
+          "height": 6144
+        },
+        {
+          "width": 6144,
+          "height": 2560
+        }
+      ],
+      "qualityOptions": [
+        "very_low",
+        "low",
+        "medium",
+        "high"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-4-6/predictions",
+      "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-4-6",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
+    },
+    {
+      "id": "replicate/alibaba/qwen-image-3-pro",
+      "name": "qwen-image-3-pro",
+      "provider": "replicate",
+      "modelId": "alibaba/qwen-image-3-pro",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "2:1",
+        "1:2"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/alibaba/qwen-image-3-pro/predictions",
+      "schemaUrl": "https://replicate.com/alibaba/qwen-image-3-pro",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/ai-forever/kandinsky-2",
@@ -3520,7 +4618,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ai-forever/kandinsky-2/predictions",
       "schemaUrl": "https://replicate.com/ai-forever/kandinsky-2",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-2-pro",
@@ -3563,7 +4661,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-2-pro/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-2-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-2-flex",
@@ -3606,7 +4704,37 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-2-flex/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-2-flex",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
+    },
+    {
+      "id": "replicate/alibaba/qwen-image-3",
+      "name": "qwen-image-3",
+      "provider": "replicate",
+      "modelId": "alibaba/qwen-image-3",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "2:1",
+        "1:2"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/alibaba/qwen-image-3/predictions",
+      "schemaUrl": "https://replicate.com/alibaba/qwen-image-3",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/ideogram-ai/ideogram-v3-turbo",
@@ -3997,7 +5125,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-v3-turbo/predictions",
       "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-v3-turbo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/google/nano-banana-2",
@@ -4041,7 +5169,37 @@
       "endpointUrl": "https://api.replicate.com/v1/models/google/nano-banana-2/predictions",
       "schemaUrl": "https://replicate.com/google/nano-banana-2",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
+    },
+    {
+      "id": "replicate/qwen/qwen-image-2",
+      "name": "qwen-image-2",
+      "provider": "replicate",
+      "modelId": "qwen/qwen-image-2",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "2:1",
+        "1:2"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/qwen/qwen-image-2/predictions",
+      "schemaUrl": "https://replicate.com/qwen/qwen-image-2",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/lucataco/ssd-1b",
@@ -4060,7 +5218,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/lucataco/ssd-1b/predictions",
       "schemaUrl": "https://replicate.com/lucataco/ssd-1b",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/comfyui/any-comfyui-workflow",
@@ -4084,7 +5242,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/comfyui/any-comfyui-workflow/predictions",
       "schemaUrl": "https://replicate.com/comfyui/any-comfyui-workflow",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-dev",
@@ -4121,7 +5279,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-dev/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-dev",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/ideogram-ai/ideogram-v2-turbo",
@@ -4505,7 +5663,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-v2-turbo/predictions",
       "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-v2-turbo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/qwen/qwen-image",
@@ -4538,7 +5696,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/qwen/qwen-image/predictions",
       "schemaUrl": "https://replicate.com/qwen/qwen-image",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/prunaai/p-image",
@@ -4567,7 +5725,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/prunaai/p-image/predictions",
       "schemaUrl": "https://replicate.com/prunaai/p-image",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.929Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/datacte/proteus-v0.3",
@@ -4586,7 +5744,46 @@
       "endpointUrl": "https://api.replicate.com/v1/models/datacte/proteus-v0.3/predictions",
       "schemaUrl": "https://replicate.com/datacte/proteus-v0.3",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
+    },
+    {
+      "id": "replicate/google/nano-banana-2-lite",
+      "name": "nano-banana-2-lite",
+      "provider": "replicate",
+      "modelId": "google/nano-banana-2-lite",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "1:4",
+        "1:8",
+        "2:3",
+        "3:2",
+        "3:4",
+        "4:1",
+        "4:3",
+        "4:5",
+        "5:4",
+        "8:1",
+        "9:16",
+        "16:9",
+        "21:9"
+      ],
+      "outputFormats": [
+        "jpg",
+        "png"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/google/nano-banana-2-lite/predictions",
+      "schemaUrl": "https://replicate.com/google/nano-banana-2-lite",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/ai-forever/kandinsky-2.2",
@@ -4610,7 +5807,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ai-forever/kandinsky-2.2/predictions",
       "schemaUrl": "https://replicate.com/ai-forever/kandinsky-2.2",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/fofr/sdxl-emoji",
@@ -4629,7 +5826,88 @@
       "endpointUrl": "https://api.replicate.com/v1/models/fofr/sdxl-emoji/predictions",
       "schemaUrl": "https://replicate.com/fofr/sdxl-emoji",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
+    },
+    {
+      "id": "replicate/prunaai/p-image-2",
+      "name": "p-image-2",
+      "provider": "replicate",
+      "modelId": "prunaai/p-image-2",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "qualityOptions": [
+        "quality",
+        "speed",
+        "cost",
+        "max"
+      ],
+      "generationModes": [
+        "quality",
+        "speed",
+        "cost",
+        "max"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "custom"
+      ],
+      "outputFormats": [
+        "png",
+        "jpg",
+        "webp",
+        "svg"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/prunaai/p-image-2/predictions",
+      "schemaUrl": "https://replicate.com/prunaai/p-image-2",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
+    },
+    {
+      "id": "replicate/prunaai/p-image-ideogram",
+      "name": "p-image-ideogram",
+      "provider": "replicate",
+      "modelId": "prunaai/p-image-ideogram",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "custom"
+      ],
+      "outputFormats": [
+        "png",
+        "jpg",
+        "webp"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/prunaai/p-image-ideogram/predictions",
+      "schemaUrl": "https://replicate.com/prunaai/p-image-ideogram",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
     },
     {
       "id": "replicate/bytedance/sdxl-lightning-4step",
@@ -4648,7 +5926,201 @@
       "endpointUrl": "https://api.replicate.com/v1/models/bytedance/sdxl-lightning-4step/predictions",
       "schemaUrl": "https://replicate.com/bytedance/sdxl-lightning-4step",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.284Z"
+    },
+    {
+      "id": "replicate/ideogram-ai/ideogram-v4-balanced",
+      "name": "ideogram-v4-balanced",
+      "provider": "replicate",
+      "modelId": "ideogram-ai/ideogram-v4-balanced",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "none",
+        "1:1",
+        "1:2",
+        "2:1",
+        "2:3",
+        "3:2",
+        "4:5",
+        "5:4",
+        "9:16",
+        "16:9",
+        "5:8",
+        "8:5",
+        "3:4",
+        "4:3",
+        "9:22",
+        "22:9",
+        "9:23",
+        "23:9",
+        "3:8",
+        "8:3",
+        "5:12",
+        "12:5"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "width": 1440,
+          "height": 2880
+        },
+        {
+          "width": 2880,
+          "height": 1440
+        },
+        {
+          "width": 1664,
+          "height": 2496
+        },
+        {
+          "width": 2496,
+          "height": 1664
+        },
+        {
+          "width": 1792,
+          "height": 2240
+        },
+        {
+          "width": 2240,
+          "height": 1792
+        },
+        {
+          "width": 1440,
+          "height": 2560
+        },
+        {
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "width": 1600,
+          "height": 2560
+        },
+        {
+          "width": 2560,
+          "height": 1600
+        },
+        {
+          "width": 1728,
+          "height": 2304
+        },
+        {
+          "width": 2304,
+          "height": 1728
+        },
+        {
+          "width": 1296,
+          "height": 3168
+        },
+        {
+          "width": 3168,
+          "height": 1296
+        },
+        {
+          "width": 1152,
+          "height": 2944
+        },
+        {
+          "width": 2944,
+          "height": 1152
+        },
+        {
+          "width": 1248,
+          "height": 3328
+        },
+        {
+          "width": 3328,
+          "height": 1248
+        },
+        {
+          "width": 1280,
+          "height": 3072
+        },
+        {
+          "width": 3072,
+          "height": 1280
+        }
+      ],
+      "qualityOptions": [
+        "2048x2048",
+        "1440x2880",
+        "2880x1440",
+        "1664x2496",
+        "2496x1664",
+        "1792x2240",
+        "2240x1792",
+        "1440x2560",
+        "2560x1440",
+        "1600x2560",
+        "2560x1600",
+        "1728x2304",
+        "2304x1728",
+        "1296x3168",
+        "3168x1296",
+        "1152x2944",
+        "2944x1152",
+        "1248x3328",
+        "3328x1248",
+        "1280x3072",
+        "3072x1280"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-v4-balanced/predictions",
+      "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-v4-balanced",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.285Z"
+    },
+    {
+      "id": "replicate/sourceful/riverflow-v2.5-pro",
+      "name": "riverflow-v2.5-pro",
+      "provider": "replicate",
+      "modelId": "sourceful/riverflow-v2.5-pro",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "qualityOptions": [
+        "1K",
+        "2K",
+        "4K"
+      ],
+      "aspectRatios": [
+        "auto",
+        "21:9",
+        "16:9",
+        "3:2",
+        "4:3",
+        "5:4",
+        "1:1",
+        "4:5",
+        "3:4",
+        "2:3",
+        "9:16"
+      ],
+      "outputFormats": [
+        "webp",
+        "png",
+        "jpg"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/sourceful/riverflow-v2.5-pro/predictions",
+      "schemaUrl": "https://replicate.com/sourceful/riverflow-v2.5-pro",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.285Z"
     },
     {
       "id": "replicate/ideogram-ai/ideogram-v2",
@@ -5032,7 +6504,37 @@
       "endpointUrl": "https://api.replicate.com/v1/models/ideogram-ai/ideogram-v2/predictions",
       "schemaUrl": "https://replicate.com/ideogram-ai/ideogram-v2",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.285Z"
+    },
+    {
+      "id": "replicate/qwen/qwen-image-2-pro",
+      "name": "qwen-image-2-pro",
+      "provider": "replicate",
+      "modelId": "qwen/qwen-image-2-pro",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "16:9",
+        "9:16",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "2:1",
+        "1:2"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/qwen/qwen-image-2-pro/predictions",
+      "schemaUrl": "https://replicate.com/qwen/qwen-image-2-pro",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/sdxl-based/realvisxl-v3-multi-controlnet-lora",
@@ -5051,7 +6553,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/sdxl-based/realvisxl-v3-multi-controlnet-lora/predictions",
       "schemaUrl": "https://replicate.com/sdxl-based/realvisxl-v3-multi-controlnet-lora",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-pro",
@@ -5087,7 +6589,35 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-pro/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-pro",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
+    },
+    {
+      "id": "replicate/krea/krea-2-large",
+      "name": "krea-2-large",
+      "provider": "replicate",
+      "modelId": "krea/krea-2-large",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "4:3",
+        "3:2",
+        "16:9",
+        "4:5",
+        "2:3",
+        "9:16"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/krea/krea-2-large/predictions",
+      "schemaUrl": "https://replicate.com/krea/krea-2-large",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/tstramer/material-diffusion",
@@ -5106,7 +6636,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/tstramer/material-diffusion/predictions",
       "schemaUrl": "https://replicate.com/tstramer/material-diffusion",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/fermatresearch/sdxl-controlnet-lora",
@@ -5125,7 +6655,35 @@
       "endpointUrl": "https://api.replicate.com/v1/models/fermatresearch/sdxl-controlnet-lora/predictions",
       "schemaUrl": "https://replicate.com/fermatresearch/sdxl-controlnet-lora",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
+    },
+    {
+      "id": "replicate/krea/krea-2-medium",
+      "name": "krea-2-medium",
+      "provider": "replicate",
+      "modelId": "krea/krea-2-medium",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "4:3",
+        "3:2",
+        "16:9",
+        "4:5",
+        "2:3",
+        "9:16"
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/krea/krea-2-medium/predictions",
+      "schemaUrl": "https://replicate.com/krea/krea-2-medium",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/lucataco/realistic-vision-v5.1",
@@ -5144,7 +6702,193 @@
       "endpointUrl": "https://api.replicate.com/v1/models/lucataco/realistic-vision-v5.1/predictions",
       "schemaUrl": "https://replicate.com/lucataco/realistic-vision-v5.1",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
+    },
+    {
+      "id": "replicate/recraft-ai/recraft-v4.1",
+      "name": "recraft-v4.1",
+      "provider": "replicate",
+      "modelId": "recraft-ai/recraft-v4.1",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "16:9",
+        "9:16",
+        "1:2",
+        "2:1",
+        "14:10",
+        "10:14",
+        "4:5",
+        "5:4",
+        "6:10"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "width": 1536,
+          "height": 768
+        },
+        {
+          "width": 768,
+          "height": 1536
+        },
+        {
+          "width": 1280,
+          "height": 832
+        },
+        {
+          "width": 832,
+          "height": 1280
+        },
+        {
+          "width": 1216,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1216
+        },
+        {
+          "width": 1152,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1152
+        },
+        {
+          "width": 832,
+          "height": 1344
+        },
+        {
+          "width": 1280,
+          "height": 896
+        },
+        {
+          "width": 896,
+          "height": 1280
+        },
+        {
+          "width": 1344,
+          "height": 768
+        },
+        {
+          "width": 768,
+          "height": 1344
+        }
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4.1/predictions",
+      "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4.1",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
+    },
+    {
+      "id": "replicate/recraft-ai/recraft-v4.1-pro",
+      "name": "recraft-v4.1-pro",
+      "provider": "replicate",
+      "modelId": "recraft-ai/recraft-v4.1-pro",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "text",
+        "image"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "aspectRatios": [
+        "1:1",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "16:9",
+        "9:16",
+        "1:2",
+        "2:1",
+        "4:5",
+        "5:4",
+        "6:10",
+        "14:10",
+        "10:14"
+      ],
+      "supportedResolutions": [
+        {
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "width": 3072,
+          "height": 1536
+        },
+        {
+          "width": 1536,
+          "height": 3072
+        },
+        {
+          "width": 2560,
+          "height": 1664
+        },
+        {
+          "width": 1664,
+          "height": 2560
+        },
+        {
+          "width": 2432,
+          "height": 1792
+        },
+        {
+          "width": 1792,
+          "height": 2432
+        },
+        {
+          "width": 2304,
+          "height": 1792
+        },
+        {
+          "width": 1792,
+          "height": 2304
+        },
+        {
+          "width": 1664,
+          "height": 2688
+        },
+        {
+          "width": 2560,
+          "height": 1792
+        },
+        {
+          "width": 1792,
+          "height": 2560
+        },
+        {
+          "width": 2688,
+          "height": 1536
+        },
+        {
+          "width": 1536,
+          "height": 2688
+        }
+      ],
+      "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v4.1-pro/predictions",
+      "schemaUrl": "https://replicate.com/recraft-ai/recraft-v4.1-pro",
+      "source": "replicate",
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/stability-ai/sdxl",
@@ -5163,7 +6907,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/stability-ai/sdxl/predictions",
       "schemaUrl": "https://replicate.com/stability-ai/sdxl",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-1.1-pro-ultra",
@@ -5199,7 +6943,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-1.1-pro-ultra/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-1.1-pro-ultra",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-2-max",
@@ -5242,7 +6986,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-2-max/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-2-max",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/stability-ai/stable-diffusion",
@@ -5261,7 +7005,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/stability-ai/stable-diffusion/predictions",
       "schemaUrl": "https://replicate.com/stability-ai/stable-diffusion",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/fofr/sticker-maker",
@@ -5285,7 +7029,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/fofr/sticker-maker/predictions",
       "schemaUrl": "https://replicate.com/fofr/sticker-maker",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/playgroundai/playground-v2.5-1024px-aesthetic",
@@ -5304,7 +7048,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/playgroundai/playground-v2.5-1024px-aesthetic/predictions",
       "schemaUrl": "https://replicate.com/playgroundai/playground-v2.5-1024px-aesthetic",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/jagilley/controlnet-scribble",
@@ -5328,7 +7072,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/jagilley/controlnet-scribble/predictions",
       "schemaUrl": "https://replicate.com/jagilley/controlnet-scribble",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/fofr/sdxl-multi-controlnet-lora",
@@ -5347,7 +7091,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/fofr/sdxl-multi-controlnet-lora/predictions",
       "schemaUrl": "https://replicate.com/fofr/sdxl-multi-controlnet-lora",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/fofr/latent-consistency-model",
@@ -5366,7 +7110,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/fofr/latent-consistency-model/predictions",
       "schemaUrl": "https://replicate.com/fofr/latent-consistency-model",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/lucataco/dreamshaper-xl-turbo",
@@ -5385,7 +7129,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/lucataco/dreamshaper-xl-turbo/predictions",
       "schemaUrl": "https://replicate.com/lucataco/dreamshaper-xl-turbo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/lucataco/open-dalle-v1.1",
@@ -5404,7 +7148,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/lucataco/open-dalle-v1.1/predictions",
       "schemaUrl": "https://replicate.com/lucataco/open-dalle-v1.1",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/adirik/realvisxl-v3.0-turbo",
@@ -5423,7 +7167,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/adirik/realvisxl-v3.0-turbo/predictions",
       "schemaUrl": "https://replicate.com/adirik/realvisxl-v3.0-turbo",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/datacte/proteus-v0.2",
@@ -5442,7 +7186,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/datacte/proteus-v0.2/predictions",
       "schemaUrl": "https://replicate.com/datacte/proteus-v0.2",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/black-forest-labs/flux-schnell",
@@ -5479,7 +7223,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/black-forest-labs/flux-schnell/predictions",
       "schemaUrl": "https://replicate.com/black-forest-labs/flux-schnell",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/recraft-ai/recraft-v3",
@@ -5577,7 +7321,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v3/predictions",
       "schemaUrl": "https://replicate.com/recraft-ai/recraft-v3",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/recraft-ai/recraft-v3-svg",
@@ -5675,7 +7419,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/recraft-ai/recraft-v3-svg/predictions",
       "schemaUrl": "https://replicate.com/recraft-ai/recraft-v3-svg",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "replicate/nvidia/sana",
@@ -5701,7 +7445,7 @@
       "endpointUrl": "https://api.replicate.com/v1/models/nvidia/sana/predictions",
       "schemaUrl": "https://replicate.com/nvidia/sana",
       "source": "replicate",
-      "lastSyncedAt": "2026-12-28T05:28:50.930Z"
+      "lastSyncedAt": "2026-12-28T15:55:33.287Z"
     },
     {
       "id": "fala/fal-ai/flux-pro",
@@ -5728,7 +7472,7 @@
       "endpointUrl": "https://fal.run/fal-ai/flux-pro",
       "schemaUrl": "https://fal.ai/models/fal-ai/flux-pro",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.002Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.755Z"
     },
     {
       "id": "fala/fal-ai/flux-pro/v1.1",
@@ -5754,7 +7498,7 @@
       "endpointUrl": "https://fal.run/fal-ai/flux-pro/v1.1",
       "schemaUrl": "https://fal.ai/models/fal-ai/flux-pro/v1.1",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.002Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.756Z"
     },
     {
       "id": "fala/fal-ai/flux-pro/v1.1-ultra",
@@ -5780,7 +7524,7 @@
       "endpointUrl": "https://fal.run/fal-ai/flux-pro/v1.1-ultra",
       "schemaUrl": "https://fal.ai/models/fal-ai/flux-pro/v1.1-ultra",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.002Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.756Z"
     },
     {
       "id": "fala/fal-ai/flux-dev",
@@ -5806,7 +7550,7 @@
       "endpointUrl": "https://fal.run/fal-ai/flux-dev",
       "schemaUrl": "https://fal.ai/models/fal-ai/flux-dev",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.002Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.756Z"
     },
     {
       "id": "fala/fal-ai/flux-schnell",
@@ -5832,7 +7576,7 @@
       "endpointUrl": "https://fal.run/fal-ai/flux-schnell",
       "schemaUrl": "https://fal.ai/models/fal-ai/flux-schnell",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.002Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.756Z"
     },
     {
       "id": "fala/fal-ai/stable-diffusion-v3-medium",
@@ -5858,7 +7602,7 @@
       "endpointUrl": "https://fal.run/fal-ai/stable-diffusion-v3-medium",
       "schemaUrl": "https://fal.ai/models/fal-ai/stable-diffusion-v3-medium",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.002Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.756Z"
     },
     {
       "id": "fala/fal-ai/stable-diffusion-xl",
@@ -5884,7 +7628,7 @@
       "endpointUrl": "https://fal.run/fal-ai/stable-diffusion-xl",
       "schemaUrl": "https://fal.ai/models/fal-ai/stable-diffusion-xl",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.002Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.756Z"
     },
     {
       "id": "fala/fal-ai/ideogram",
@@ -5910,7 +7654,7 @@
       "endpointUrl": "https://fal.run/fal-ai/ideogram",
       "schemaUrl": "https://fal.ai/models/fal-ai/ideogram",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.003Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.756Z"
     },
     {
       "id": "fala/fal-ai/ideogram/v2",
@@ -5936,7 +7680,7 @@
       "endpointUrl": "https://fal.run/fal-ai/ideogram/v2",
       "schemaUrl": "https://fal.ai/models/fal-ai/ideogram/v2",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.003Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.756Z"
     },
     {
       "id": "fala/fal-ai/recraft-v3",
@@ -5962,7 +7706,7 @@
       "endpointUrl": "https://fal.run/fal-ai/recraft-v3",
       "schemaUrl": "https://fal.ai/models/fal-ai/recraft-v3",
       "source": "fala",
-      "lastSyncedAt": "2026-12-28T05:28:49.003Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.756Z"
     },
     {
       "id": "huggingface/Comfy-Org/Qwen-Image-2.1",
@@ -5979,7 +7723,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:49.276Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.884Z"
     },
     {
       "id": "huggingface/Comfy-Org/Krea-2",
@@ -5996,7 +7740,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Comfy-Org/Krea-2",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:49.368Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.907Z"
     },
     {
       "id": "huggingface/Comfy-Org/MiniMax-H3-Image",
@@ -6013,7 +7757,7 @@
       ],
       "schemaUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:49.467Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.928Z"
     },
     {
       "id": "huggingface/black-forest-labs/flux-3-image-klein-comfy",
@@ -6031,25 +7775,7 @@
       ],
       "schemaUrl": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:49.658Z"
-    },
-    {
-      "id": "huggingface/unsloth/Qwen-Image-Edit-2511-GGUF",
-      "name": "unsloth/Qwen-Image-Edit-2511-GGUF",
-      "provider": "huggingface",
-      "modelId": "unsloth/Qwen-Image-Edit-2511-GGUF",
-      "modality": "image",
-      "capability": "image_generation",
-      "inputTypes": [
-        "image",
-        "text"
-      ],
-      "outputTypes": [
-        "image"
-      ],
-      "schemaUrl": "https://huggingface.co/unsloth/Qwen-Image-Edit-2511-GGUF",
-      "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:49.758Z"
+      "lastSyncedAt": "2026-12-28T15:55:30.980Z"
     },
     {
       "id": "huggingface/unsloth/flux-3-image-klein-GGUF",
@@ -6067,7 +7793,25 @@
       ],
       "schemaUrl": "https://huggingface.co/unsloth/flux-3-image-klein-GGUF",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:49.847Z"
+      "lastSyncedAt": "2026-12-28T15:55:31.002Z"
+    },
+    {
+      "id": "huggingface/unsloth/Qwen-Image-Edit-2511-GGUF",
+      "name": "unsloth/Qwen-Image-Edit-2511-GGUF",
+      "provider": "huggingface",
+      "modelId": "unsloth/Qwen-Image-Edit-2511-GGUF",
+      "modality": "image",
+      "capability": "image_generation",
+      "inputTypes": [
+        "image",
+        "text"
+      ],
+      "outputTypes": [
+        "image"
+      ],
+      "schemaUrl": "https://huggingface.co/unsloth/Qwen-Image-Edit-2511-GGUF",
+      "source": "huggingface",
+      "lastSyncedAt": "2026-12-28T15:55:31.027Z"
     },
     {
       "id": "huggingface/mattmdjaga/segformer_b2_clothes",
@@ -6084,7 +7828,7 @@
       ],
       "schemaUrl": "https://huggingface.co/mattmdjaga/segformer_b2_clothes",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:52.644Z"
+      "lastSyncedAt": "2026-12-28T15:55:31.760Z"
     },
     {
       "id": "huggingface/ZhengPeng7/BiRefNet",
@@ -6101,7 +7845,7 @@
       ],
       "schemaUrl": "https://huggingface.co/ZhengPeng7/BiRefNet",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:52.738Z"
+      "lastSyncedAt": "2026-12-28T15:55:31.783Z"
     },
     {
       "id": "huggingface/nvidia/segformer-b2-finetuned-ade-512-512",
@@ -6118,7 +7862,7 @@
       ],
       "schemaUrl": "https://huggingface.co/nvidia/segformer-b2-finetuned-ade-512-512",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:52.829Z"
+      "lastSyncedAt": "2026-12-28T15:55:31.812Z"
     },
     {
       "id": "huggingface/timm/tf_efficientnetv2_s.in21k_ft_in1k",
@@ -6135,7 +7879,7 @@
       ],
       "schemaUrl": "https://huggingface.co/timm/tf_efficientnetv2_s.in21k_ft_in1k",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:53.022Z"
+      "lastSyncedAt": "2026-12-28T15:55:31.879Z"
     },
     {
       "id": "huggingface/timm/efficientnetv2_rw_s.ra2_in1k",
@@ -6152,7 +7896,7 @@
       ],
       "schemaUrl": "https://huggingface.co/timm/efficientnetv2_rw_s.ra2_in1k",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:53.112Z"
+      "lastSyncedAt": "2026-12-28T15:55:31.900Z"
     },
     {
       "id": "huggingface/google/vit-base-patch16-224",
@@ -6169,7 +7913,7 @@
       ],
       "schemaUrl": "https://huggingface.co/google/vit-base-patch16-224",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:53.196Z"
+      "lastSyncedAt": "2026-12-28T15:55:31.922Z"
     },
     {
       "id": "huggingface/laion/clap-htsat-fused",
@@ -6186,7 +7930,7 @@
       ],
       "schemaUrl": "https://huggingface.co/laion/clap-htsat-fused",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:53.386Z"
+      "lastSyncedAt": "2026-12-28T15:55:31.970Z"
     },
     {
       "id": "huggingface/MIT/ast-finetuned-audioset-10-10-0.4593",
@@ -6203,7 +7947,7 @@
       ],
       "schemaUrl": "https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:53.476Z"
+      "lastSyncedAt": "2026-12-28T15:55:31.991Z"
     },
     {
       "id": "huggingface/audeering/wav2vec2-large-robust-24-ft-age-gender",
@@ -6220,8 +7964,8 @@
       ],
       "schemaUrl": "https://huggingface.co/audeering/wav2vec2-large-robust-24-ft-age-gender",
       "source": "huggingface",
-      "lastSyncedAt": "2026-12-28T05:28:53.569Z"
+      "lastSyncedAt": "2026-12-28T15:55:32.012Z"
     }
   ],
-  "count": 113
+  "count": 138
 }
