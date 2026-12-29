@@ -2528,12 +2528,12 @@
     "tokens": "audio-cpp/audio.cpp-gguf huggingface/audio-cpp/audio.cpp-gguf huggingface audio_generation audio   "
   },
   {
-    "id": "huggingface/coqui/XTTS-v2",
-    "name": "coqui/XTTS-v2",
+    "id": "huggingface/ResembleAI/chatterbox",
+    "name": "ResembleAI/chatterbox",
     "provider": "huggingface",
     "modality": "audio",
     "capability": "audio_generation",
-    "tokens": "coqui/xtts-v2 huggingface/coqui/xtts-v2 huggingface audio_generation audio   "
+    "tokens": "resembleai/chatterbox huggingface/resembleai/chatterbox huggingface audio_generation audio   "
   },
   {
     "id": "huggingface/facebook/musicgen-medium",
