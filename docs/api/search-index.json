@@ -160,12 +160,28 @@
     "tokens": "kling-v4.5-preview replicate/kwaivgi/kling-v4.5-preview replicate video_generation video 16:9 9:16 1:1 21:9 480p 1080p "
   },
   {
+    "id": "replicate/heygen/avatar-6",
+    "name": "avatar-6",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "avatar-6 replicate/heygen/avatar-6 replicate video_generation video  1080p 2k "
+  },
+  {
     "id": "replicate/kwaivgi/kling-v4-flash",
     "name": "kling-v4-flash",
     "provider": "replicate",
     "modality": "video",
     "capability": "video_generation",
     "tokens": "kling-v4-flash replicate/kwaivgi/kling-v4-flash replicate video_generation video 16:9 9:16 1:1 21:9  "
+  },
+  {
+    "id": "replicate/heygen/avatar-6-turbo",
+    "name": "avatar-6-turbo",
+    "provider": "replicate",
+    "modality": "video",
+    "capability": "video_generation",
+    "tokens": "avatar-6-turbo replicate/heygen/avatar-6-turbo replicate video_generation video  1080p 2k "
   },
   {
     "id": "replicate/wan-video/wan-2.7-i2v",
