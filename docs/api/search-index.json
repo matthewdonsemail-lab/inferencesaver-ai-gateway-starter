@@ -2456,12 +2456,12 @@
     "tokens": "lightricks/ltx-video huggingface/lightricks/ltx-video huggingface video_generation video   "
   },
   {
-    "id": "huggingface/Lightricks/LTX-2.5",
-    "name": "Lightricks/LTX-2.5",
+    "id": "huggingface/sfumato-ai/MiniMax-H3-INT4",
+    "name": "sfumato-ai/MiniMax-H3-INT4",
     "provider": "huggingface",
     "modality": "video",
     "capability": "video_generation",
-    "tokens": "lightricks/ltx-2.5 huggingface/lightricks/ltx-2.5 huggingface video_generation video   "
+    "tokens": "sfumato-ai/minimax-h3-int4 huggingface/sfumato-ai/minimax-h3-int4 huggingface video_generation video   "
   },
   {
     "id": "huggingface/QuantStack/Wan2.2-TI2V-5B-GGUF",
