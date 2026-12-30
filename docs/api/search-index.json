@@ -2456,12 +2456,12 @@
     "tokens": "lightricks/ltx-video huggingface/lightricks/ltx-video huggingface video_generation video   "
   },
   {
-    "id": "huggingface/sfumato-ai/MiniMax-H3-INT4",
-    "name": "sfumato-ai/MiniMax-H3-INT4",
+    "id": "huggingface/Lightricks/LTX-2.5",
+    "name": "Lightricks/LTX-2.5",
     "provider": "huggingface",
     "modality": "video",
     "capability": "video_generation",
-    "tokens": "sfumato-ai/minimax-h3-int4 huggingface/sfumato-ai/minimax-h3-int4 huggingface video_generation video   "
+    "tokens": "lightricks/ltx-2.5 huggingface/lightricks/ltx-2.5 huggingface video_generation video   "
   },
   {
     "id": "huggingface/QuantStack/Wan2.2-TI2V-5B-GGUF",
@@ -2640,20 +2640,20 @@
     "tokens": "timm/tf_efficientnetv2_s.in21k_ft_in1k huggingface/timm/tf_efficientnetv2_s.in21k_ft_in1k huggingface image_generation image   "
   },
   {
-    "id": "huggingface/timm/efficientnetv2_rw_s.ra2_in1k",
-    "name": "timm/efficientnetv2_rw_s.ra2_in1k",
-    "provider": "huggingface",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "timm/efficientnetv2_rw_s.ra2_in1k huggingface/timm/efficientnetv2_rw_s.ra2_in1k huggingface image_generation image   "
-  },
-  {
     "id": "huggingface/google/vit-base-patch16-224",
     "name": "google/vit-base-patch16-224",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "google/vit-base-patch16-224 huggingface/google/vit-base-patch16-224 huggingface image_generation image   "
+  },
+  {
+    "id": "huggingface/timm/efficientnetv2_rw_s.ra2_in1k",
+    "name": "timm/efficientnetv2_rw_s.ra2_in1k",
+    "provider": "huggingface",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "timm/efficientnetv2_rw_s.ra2_in1k huggingface/timm/efficientnetv2_rw_s.ra2_in1k huggingface image_generation image   "
   },
   {
     "id": "huggingface/laion/clap-htsat-fused",
