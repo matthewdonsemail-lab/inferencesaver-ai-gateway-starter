@@ -768,6 +768,14 @@
     "tokens": "hidream-l1-full replicate/prunaai/hidream-l1-full replicate image_generation image  unsqueezed 🍋 (highest quality) lightly juiced 🍊 (more consistent) juiced 🔥 (more speed) extra juiced 🚀 (even more speed) png jpg webp"
   },
   {
+    "id": "replicate/alibaba/qwen-image-3.5",
+    "name": "qwen-image-3.5",
+    "provider": "replicate",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "qwen-image-3.5 replicate/alibaba/qwen-image-3.5 replicate image_generation image 1:1 16:9 9:16 4:3 3:4 3:2 2:3 5:4 4:5 2:1 1:2 21:9 9:21 1k 2k "
+  },
+  {
     "id": "replicate/nvidia/sana-sprint-1.6b",
     "name": "sana-sprint-1.6b",
     "provider": "replicate",
@@ -2416,20 +2424,20 @@
     "tokens": "comfy-org/minimax-h3-image huggingface/comfy-org/minimax-h3-image huggingface image_generation image   "
   },
   {
-    "id": "huggingface/black-forest-labs/flux-3-image-klein-comfy",
-    "name": "black-forest-labs/flux-3-image-klein-comfy",
-    "provider": "huggingface",
-    "modality": "image",
-    "capability": "image_generation",
-    "tokens": "black-forest-labs/flux-3-image-klein-comfy huggingface/black-forest-labs/flux-3-image-klein-comfy huggingface image_generation image   "
-  },
-  {
     "id": "huggingface/unsloth/flux-3-image-klein-GGUF",
     "name": "unsloth/flux-3-image-klein-GGUF",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
     "tokens": "unsloth/flux-3-image-klein-gguf huggingface/unsloth/flux-3-image-klein-gguf huggingface image_generation image   "
+  },
+  {
+    "id": "huggingface/black-forest-labs/flux-3-image-klein-comfy",
+    "name": "black-forest-labs/flux-3-image-klein-comfy",
+    "provider": "huggingface",
+    "modality": "image",
+    "capability": "image_generation",
+    "tokens": "black-forest-labs/flux-3-image-klein-comfy huggingface/black-forest-labs/flux-3-image-klein-comfy huggingface image_generation image   "
   },
   {
     "id": "huggingface/unsloth/Qwen-Image-Edit-2511-GGUF",
