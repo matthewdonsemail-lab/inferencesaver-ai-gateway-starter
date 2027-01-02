@@ -2656,12 +2656,12 @@
     "tokens": "google/vit-base-patch16-224 huggingface/google/vit-base-patch16-224 huggingface image_generation image   "
   },
   {
-    "id": "huggingface/timm/efficientnetv2_rw_s.ra2_in1k",
-    "name": "timm/efficientnetv2_rw_s.ra2_in1k",
+    "id": "huggingface/BVRA/MegaDescriptor-T-224",
+    "name": "BVRA/MegaDescriptor-T-224",
     "provider": "huggingface",
     "modality": "image",
     "capability": "image_generation",
-    "tokens": "timm/efficientnetv2_rw_s.ra2_in1k huggingface/timm/efficientnetv2_rw_s.ra2_in1k huggingface image_generation image   "
+    "tokens": "bvra/megadescriptor-t-224 huggingface/bvra/megadescriptor-t-224 huggingface image_generation image   "
   },
   {
     "id": "huggingface/laion/clap-htsat-fused",
